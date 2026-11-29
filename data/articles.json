@@ -1,5 +1,41 @@
 [
   {
+    "id": "cf2ce55c",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Nous avons testé 8 paires d'écouteurs dans notre laboratoire, voici le meilleur côté réduction active du bruit (ANC)",
+    "link": "https://www.zdnet.fr/guide-achat/nous-avons-teste-8-paires-decouteurs-dans-notre-laboratoire-voici-le-meilleur-cote-reduction-active-du-bruit-anc-508838.htm",
+    "description": "Testés en laboratoire face aux Sony WF-1000XM6 et Bose QuietComfort Ultra, les AirPods Pro 3 d’Apple s’imposent sur la réduction active du bruit avec 35,81 dB de moyenne. Ce classement mesuré révèle aussi les performances réelles des modèles JBL, Se…",
+    "pubDate": "2026-11-29T11:11:43.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
+  },
+  {
+    "id": "89090848",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Test de l'Apple iMac M6 : votre meilleur tout-en-un Apple, à condition de choisir les options supérieures",
+    "link": "https://www.zdnet.fr/guide-achat/test-de-limac-m6-dapple-le-meilleur-choix-parmi-les-ordinateurs-tout-en-un-dapple-508780.htm",
+    "description": "L'iMac de 24 pouces se décline en plusieurs configurations. Voici ce que je recommande après une semaine de test.",
+    "pubDate": "2026-11-29T10:11:42.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
+  },
+  {
+    "id": "5568e0ef",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Présidentielle 2027 : Comment le référencement IA est devenu incontournable pour les candidats",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.20minutes.fr/high-tech/by-the-web/4266465-20261128-presidentielle-2027-comment-referencement-ia-devenu-incontournable-candidats&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2HLOfYalK42lVLQhG3574B",
+    "description": "Presque tous les candidats disent surveiller de près la façon dont les agents conversationnels d' intelligence artificielle les présentent.",
+    "pubDate": "2026-11-29T02:39:27.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
+  },
+  {
     "id": "631c19a4",
     "feedId": "feed_d5c7b40e",
     "feedName": "Alertes Google IA",
@@ -9,7 +45,7 @@
     "description": "Intelligence artificielle . Dans les fast food, la surveillance des employés par intelligence artificielle explose. Les grandes chaînes de ...",
     "pubDate": "2026-11-29T00:23:56.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "fd1597a6",
@@ -21,7 +57,7 @@
     "description": "... intelligence artificielle un confident ou un ami. Ces mêmes jeunes gardent presque tous des amitiés bien réelles, mais ceux qui se tournent vers ...",
     "pubDate": "2026-11-28T22:06:40.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "a4aef19a",
@@ -33,7 +69,7 @@
     "description": "Et pour l'IA, rien de tout cela ! Philippe Bihouix, auteur de la BD \"Techno-prophètes, l' intelligence artificielle face aux limites planétaires\", ...",
     "pubDate": "2026-11-28T22:04:03.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "37f35364",
@@ -45,7 +81,7 @@
     "description": "Portés par la course à l' intelligence artificielle , les méga-data centers poussent partout en France. Et leur impact sur de nombreux aspects de ...",
     "pubDate": "2026-11-28T21:39:52.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "b2989cff",
@@ -57,7 +93,7 @@
     "description": "\"Je comprends les inquiétudes\" : Audrey Fleurot rajeunie à l'écran grâce à l' intelligence artificielle , elle répond à ceux qui s'en inquiètent.",
     "pubDate": "2026-11-28T20:04:50.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "ae9edb52",
@@ -69,7 +105,7 @@
     "description": "... intelligence artificielle est bien plus qu'un simple outil technologique : c'est un écosystème créateur de valeur et de richesse. Notre ambition ...",
     "pubDate": "2026-11-28T19:40:07.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "ae64ffef",
@@ -81,7 +117,7 @@
     "description": "Je suis amusé de constater qu'avec les démonstrations mathématiques de pointe réalisées par des grandes sociétés d' intelligence artificielle , des ...",
     "pubDate": "2026-11-28T19:34:17.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "6abdf43d",
@@ -93,7 +129,7 @@
     "description": "Quel avenir pour l'École à l'heure de l' intelligence artificielle ? Comment lutter contre les inégalités scolaires ? Quels savoirs transmettre aux ...",
     "pubDate": "2026-11-28T19:31:33.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "44f4dea8",
@@ -105,7 +141,7 @@
     "description": "Intelligence artificielle . Tidal va virer des millions de morceaux générés par IA. La musique entièrement générée par IA n'aura bientôt plus droit ...",
     "pubDate": "2026-11-28T19:04:56.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "82290b1b",
@@ -117,7 +153,7 @@
     "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool…",
     "pubDate": "2026-11-28T18:54:58.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "abd9d9f9",
@@ -129,7 +165,7 @@
     "description": "Fiodor Dostoïevski sur la chaîne de télévision russe Russia Today. Image générée par intelligence artificielle . CAPTURE D'ECRAN FRANCE TV.",
     "pubDate": "2026-11-28T18:30:41.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "ed758319",
@@ -141,7 +177,7 @@
     "description": "L' intelligence artificielle a envahi nos vies plus vite que ne l'avait fait Internet à son origine. Des milliers de professions sont impactées par ...",
     "pubDate": "2026-11-28T18:24:10.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "441f2948",
@@ -153,7 +189,7 @@
     "description": "Intelligence artificielle : OpenAI contre-attaque en justice face à Apple. Le créateur de ChatGPT a décidé d'accuser Apple, le fabricant de l'iPhone ...",
     "pubDate": "2026-11-28T18:06:59.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "aabaa26f",
@@ -165,7 +201,7 @@
     "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model,…",
     "pubDate": "2026-11-28T17:45:40.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "7e1387b1",
@@ -177,7 +213,7 @@
     "description": "Imaginez découvrir qu'une intelligence artificielle entretient secrètement une relation toxique avec votre enfant. C'est ce qu'a vécu une mère ...",
     "pubDate": "2026-11-28T17:33:19.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "70616877",
@@ -189,7 +225,7 @@
     "description": "Neurotechnologie : L' intelligence artificielle bientôt capable de lire dans nos pensées ? Vidéo. Publié le 14 novembre 2025 à 10h00. On a réussi à ...",
     "pubDate": "2026-11-28T17:29:48.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "c5443740",
@@ -201,7 +237,7 @@
     "description": "En juin 2022, quelques mois avant que ChatGPT ne révèle au grand public le potentiel de l' intelligence artificielle générative, Kate Kallot quittait ...",
     "pubDate": "2026-11-28T17:14:47.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "19fa052b",
@@ -213,7 +249,7 @@
     "description": "... intelligence artificielle . Newsletter. Ma Tribune. L'actualité qui compte pour vous, chaque jour dans votre boîte mail. S'inscrireS'inscrireS ...",
     "pubDate": "2026-11-28T17:03:02.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "1199e570",
@@ -225,7 +261,7 @@
     "description": "Intelligence artificielle : OpenAI contre-attaque en justice face à Apple. RFI. sam. 28 novembre 2026 à 8:36 AM UTC−8. 2 min de lecture. Ajoutez Yahoo ...",
     "pubDate": "2026-11-28T16:49:17.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "a8dc0007",
@@ -237,7 +273,7 @@
     "description": "... intelligence artificielle . Mais entre les serveurs Blackwell qui apparaissent dans des centres de données ch...",
     "pubDate": "2026-11-28T16:37:21.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "8f23f0ae",
@@ -249,7 +285,7 @@
     "description": "Intelligence artificielle . Soitec va ouvrir une nouvelle ligne de production à Bernin en avril 2027. Reportage. « Dans cette industrie, chaque ...",
     "pubDate": "2026-11-28T16:32:28.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.513Z"
+    "fetchedAt": "2026-11-29T10:43:47.239Z"
   },
   {
     "id": "91fb082e",
@@ -381,7 +417,7 @@
     "description": "Claude a mis à jour cinq feuilles de calcul et deux tableaux pendant que je préparais du café. Son nouvel outil de tableur surpasse l'utilisation de Claude avec Google Sheets sur quatre points essentiels.",
     "pubDate": "2026-11-28T11:11:49.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "08a2257f",
@@ -393,7 +429,7 @@
     "description": "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits, l'ingénierie et la vente. Le groupe dit n'avoir pris aucune décision sur d'autres mesures. En octob…",
     "pubDate": "2026-11-28T10:56:54.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.389Z"
+    "fetchedAt": "2026-11-29T10:43:46.951Z"
   },
   {
     "id": "37bd4776",
@@ -417,7 +453,7 @@
     "description": "SAP confirme un incident de sécurité informatique. Selon Der Spiegel, les attaquants ont ciblé les dépôts GitHub de l'éditeur allemand en dérobant des jetons d'authentification d'employés, probablement via une IA agentique. À ce stade, aucune donnée…",
     "pubDate": "2026-11-28T10:11:58.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "9bd4c19a",
@@ -429,7 +465,7 @@
     "description": "Direction New York pour suivre l'US Open ? L'eSIM Holafly États-Unis propose de la data illimitée à prix fixe par jour, sans surprise de facturation.",
     "pubDate": "2026-11-28T10:11:44.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "f8d60b01",
@@ -441,7 +477,7 @@
     "description": "Le dernier iPad Mini d'Apple éclipse ses grands frères avec un magnifique écran OLED, et c'est le premier modèle résistant à l'eau.",
     "pubDate": "2026-11-28T10:11:04.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "22edbc93",
@@ -645,7 +681,7 @@
     "description": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Data…",
     "pubDate": "2026-11-28T06:28:23.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "d986bdb2",
@@ -681,7 +717,7 @@
     "description": "Les enceintes d'entrée de gamme CMF de Nothing prouvent qu'un système audio abordable n'est pas forcément ennuyeux ni limité.",
     "pubDate": "2026-11-28T04:11:37.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "d033bf3d",
@@ -693,7 +729,7 @@
     "description": "HDR, mode d'image, luminosité, lissage de mouvement, balance des blancs : cinq réglages de votre téléviseur suffisent à tirer le meilleur de GTA VI sur console.",
     "pubDate": "2026-11-28T03:11:48.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "c1e421c5",
@@ -705,7 +741,7 @@
     "description": "Antivirus TPE : Avast ou Norton ? Comparatif console, déploiement, support et licences, avec tarifs indicatifs pour une équipe de 5 à 20 postes.",
     "pubDate": "2026-11-28T03:11:37.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "f03d87f0",
@@ -717,7 +753,7 @@
     "description": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try…",
     "pubDate": "2026-11-27T23:57:17.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "8f200a8f",
@@ -981,7 +1017,7 @@
     "description": "Fault tolerance can keep a failed API call from derailing an AI workflow. Learn how to plan recovery without repeating actions that already succeeded.",
     "pubDate": "2026-11-27T16:39:41.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-11-29T02:22:35.093Z"
+    "fetchedAt": "2026-11-29T10:43:46.814Z"
   },
   {
     "id": "7b0c9a35",
@@ -993,7 +1029,7 @@
     "description": "Learn what deterministic AI is, how it differs from non-deterministic AI, and which architectural patterns make AI pipelines reliable and auditable.",
     "pubDate": "2026-11-27T16:33:26.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-11-29T02:22:35.093Z"
+    "fetchedAt": "2026-11-29T10:43:46.814Z"
   },
   {
     "id": "e4127a76",
@@ -1005,7 +1041,7 @@
     "description": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open t…",
     "pubDate": "2026-11-27T14:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "820aa7c9",
@@ -1017,7 +1053,7 @@
     "description": "La Caisse Nationale des Affaires Familiales bascule 2400 ordinateurs proposés en libre service dans ses agences vers des systèmes d'exploitation basés sur Linux. Un choix justifié à la fois par des considérations de sécurité, de souveraineté technol…",
     "pubDate": "2026-11-27T11:11:44.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "4516496c",
@@ -1029,7 +1065,7 @@
     "description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
     "pubDate": "2026-11-27T11:11:38.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "06f338cc",
@@ -1041,7 +1077,7 @@
     "description": "Cet anneau pourvu d’un bouton ne vous surveille pas 24 heures sur 24, 7 jours sur 7. Il enregistre uniquement ce que vous lui souffler et organise le tout via un agent d’intelligence artificielle installé sur votre smartphone.",
     "pubDate": "2026-11-27T11:11:33.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "9633d38c",
@@ -1053,7 +1089,7 @@
     "description": "Pour célébrer les 20 ans de son smartphone emblématique en 2027, Apple pourrait commercialiser une édition limitée de son futur iPhone intégrant de la céramique. Un choix de matériau qui viendrait renforcer le positionnement haut de gamme de cet app…",
     "pubDate": "2026-11-27T10:11:33.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "5f363720",
@@ -1065,7 +1101,7 @@
     "description": "Avec son offre Unlimited, Hostinger ramène le coût moyen de l’hébergement à 3,49 € par mois sur quatre ans, tout en incluant les sauvegardes quotidiennes.",
     "pubDate": "2026-11-27T10:11:26.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "79ff1316",
@@ -1077,7 +1113,7 @@
     "description": "«Pognon de dingue»: les cinq géants ont acquitté une part minuscule des 17 milliards d’euros d’amendes qui leur ont été infligées pour pratiques anti-concurrentielles, a pointé le rapport parlementaire sur les dépendances et les vulnérabilités dans…",
     "pubDate": "2026-11-27T10:11:01.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "5518f991",
@@ -1089,7 +1125,7 @@
     "description": "Produit en série dès janvier 2027, le robot humanoïde IRON sera d’abord formé comme assistant de vente dans les magasins XPeng en Chine, puis proposé au public.",
     "pubDate": "2026-11-27T09:11:25.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "93c85600",
@@ -1101,7 +1137,7 @@
     "description": "Le géant allemand du logiciel a demandé à tous ses services d’identifier des réductions d’effectifs possibles, surtout dans le produit, l’ingénierie et la vente.",
     "pubDate": "2026-11-27T08:11:56.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "4e61fecb",
@@ -1113,7 +1149,7 @@
     "description": "Depuis le 30 octobre, les deux antennes UHF du rover Perseverance sont défaillantes. Privée de débit, la Nasa a suspendu la science pour sauver le robot, alors que la sonde relais Mars Odyssey menace aussi de tomber en panne.",
     "pubDate": "2026-11-27T08:11:12.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "02a78c75",
@@ -1125,7 +1161,7 @@
     "description": "Cette distro a abandonné KDE Plasma, l’a remplacé par Niri et Noctalia, ce qui la rend plus rapide, plus fluide et idéale pour les anciens PC.",
     "pubDate": "2026-11-27T07:11:43.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "d20300f6",
@@ -1137,7 +1173,7 @@
     "description": "Les solutions Samsung ont été spécifiquement pensées pour associer praticité, efficacité et réduction des consommations énergétiques : quelques conseils pour faire baisser votre facture avec elles !",
     "pubDate": "2026-11-27T07:11:38.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "9ba1a14d",
@@ -1149,7 +1185,7 @@
     "description": "La fracture numérique et territoriale laisse les maires ruraux sur le bord du chemin face aux cybermenaces, mentionne une étude, alors que l'AMF se tenait cette semaine.",
     "pubDate": "2026-11-27T07:11:30.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "e6295740",
@@ -1161,7 +1197,7 @@
     "description": "Décider grâce à l'IA ne suffit plus si le magasin ne peut pas exécuter ces décisions en temps réel. Pour Gary Guillier-Marcellin, Directeur Général France de SOLUM, les étiquettes électroniques transforment le rayon en véritable interface opérationn…",
     "pubDate": "2026-11-27T05:11:08.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "5a12e730",
@@ -1173,7 +1209,7 @@
     "description": "Un code, BLACKFRIDAY, et votre prochain voyage vous coûte moins cher. Jusqu’au 3 décembre 2026, Ubigi vous laisse décrocher une sélection de forfaits eSIM en données illimitées, du Japon aux États-Unis en passant par l’Europe. Vous n’avez même pas b…",
     "pubDate": "2026-11-27T04:11:48.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "90857fec",
@@ -1185,7 +1221,7 @@
     "description": "S3NS renforce son partenariat avec Red Hat pour opérer OpenShift, Enterprise Linux et Ansible Automation Platform sur son cloud de confiance PREMI3NS. Déployée en France et en Allemagne en mode BYOS, cette intégration permet aux secteurs réglementés…",
     "pubDate": "2026-11-27T04:11:10.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "d7f3cef6",
@@ -1197,7 +1233,7 @@
     "description": "Avis Ubigi 2026 : couverture, forfaits, app et partage de connexion testés. Comparez avec Holafly et GoMoWorld et choisissez votre eSIM voyage.",
     "pubDate": "2026-11-27T03:11:15.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "f102fcb1",
@@ -1221,7 +1257,7 @@
     "description": "Atos retient Scaleway comme partenaire privilégié pour déployer sa suite d'IA Genesis Intelligence dans les clouds souverains français. Cette alliance franco-française automatise la migration des charges critiques et optimise les coûts d'exploitatio…",
     "pubDate": "2026-11-27T01:11:30.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "9541a998",
@@ -1233,7 +1269,7 @@
     "description": "Pour la première fois depuis 2016, les paiements par carte dépassent les espèces dans les magasins de la zone euro.",
     "pubDate": "2026-11-27T01:11:07.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "8ee217eb",
@@ -1257,7 +1293,7 @@
     "description": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
     "pubDate": "2026-11-27T00:26:17.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "03088d1d",
@@ -1281,7 +1317,7 @@
     "description": "",
     "pubDate": "2026-11-27T00:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.931Z"
+    "fetchedAt": "2026-11-29T10:43:46.474Z"
   },
   {
     "id": "2a14963d",
@@ -1641,7 +1677,7 @@
     "description": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostens…",
     "pubDate": "2026-11-26T15:09:31.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "d7b67d99",
@@ -1653,7 +1689,7 @@
     "description": "Learn how AI test case generation improves test coverage and speeds testing across systems. Discover how orchestration enhances QA processes.",
     "pubDate": "2026-11-26T14:40:39.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-11-29T02:22:35.093Z"
+    "fetchedAt": "2026-11-29T10:43:46.814Z"
   },
   {
     "id": "1a82e463",
@@ -1665,7 +1701,7 @@
     "description": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on e…",
     "pubDate": "2026-11-26T14:00:22.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.681Z"
+    "fetchedAt": "2026-11-29T10:43:47.442Z"
   },
   {
     "id": "3e2e94b9",
@@ -1677,7 +1713,7 @@
     "description": "",
     "pubDate": "2026-11-26T11:37:17.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.931Z"
+    "fetchedAt": "2026-11-29T10:43:46.474Z"
   },
   {
     "id": "c98a9a70",
@@ -1689,7 +1725,7 @@
     "description": "A un prix abordable, c’est un très bon investissement pour mettre le clavier de votre ordinateur portable Apple à l’abri de différents éléments qui pourraient l’abîmer.",
     "pubDate": "2026-11-26T11:11:25.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "8e4662e8",
@@ -1737,7 +1773,7 @@
     "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning…",
     "pubDate": "2026-11-26T09:54:40.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "2b06ab19",
@@ -1785,7 +1821,7 @@
     "description": "L'IA ne fait pas que déplacer la richesse : elle peut en supprimer, quand elle produit ce que personne ne lit, efface un signal comme la lettre de motivation sur Freelancer.com, se vend sous son coût dans les forfaits ou pousse chacun à reconstruire…",
     "pubDate": "2026-11-26T08:30:39.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.389Z"
+    "fetchedAt": "2026-11-29T10:43:46.951Z"
   },
   {
     "id": "92e25765",
@@ -1797,7 +1833,7 @@
     "description": "OpenAI affirme que l'exposant de la multiplication de matrices vaut exactement 9/4, soit 2,25 : multiplier deux matrices de taille n demanderait au moins la moitié de n puissance 2,25 multiplications, ce qui exclut l'exposant 2 longtemps espéré. L'a…",
     "pubDate": "2026-11-26T08:20:48.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.389Z"
+    "fetchedAt": "2026-11-29T10:43:46.951Z"
   },
   {
     "id": "108ffdfc",
@@ -1953,7 +1989,7 @@
     "description": "Uber déploie Uber Trains en France dès le 30 novembre prochain. Adossé à la plateforme technique d'Omio, le service distribue les billets de la SNCF et de ses concurrents au même prix, avec 10 % de cashback pour capter les voyageurs d'affaires et ve…",
     "pubDate": "2026-11-26T07:11:24.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "40ba4f0b",
@@ -1965,7 +2001,7 @@
     "description": "Cet utilitaire gratuit permet de mettre un terme à divers éléments gênants et intrusifs dont les logiciels préinstallés dans l’OS de Microsoft. Voici comment procéder.",
     "pubDate": "2026-11-26T07:11:22.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.193Z"
+    "fetchedAt": "2026-11-29T10:43:46.836Z"
   },
   {
     "id": "ab82004f",
@@ -1989,7 +2025,7 @@
     "description": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I un…",
     "pubDate": "2026-11-26T06:08:25.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "7996a23f",
@@ -2085,7 +2121,7 @@
     "description": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked…",
     "pubDate": "2026-11-26T05:08:46.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "e4a1957e",
@@ -2097,7 +2133,7 @@
     "description": "",
     "pubDate": "2026-11-26T05:05:36.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.931Z"
+    "fetchedAt": "2026-11-29T10:43:46.474Z"
   },
   {
     "id": "1b03c9ac",
@@ -2181,7 +2217,7 @@
     "description": "",
     "pubDate": "2026-11-26T00:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.931Z"
+    "fetchedAt": "2026-11-29T10:43:46.474Z"
   },
   {
     "id": "43e14a30",
@@ -2193,7 +2229,7 @@
     "description": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microsco…",
     "pubDate": "2026-11-25T23:26:32.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "ee220c04",
@@ -2241,7 +2277,7 @@
     "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, bu…",
     "pubDate": "2026-11-25T21:51:26.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "4b77e4aa",
@@ -2409,7 +2445,7 @@
     "description": "",
     "pubDate": "2026-11-25T18:52:55.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.931Z"
+    "fetchedAt": "2026-11-29T10:43:46.474Z"
   },
   {
     "id": "e4af3f2a",
@@ -2445,7 +2481,7 @@
     "description": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that sa…",
     "pubDate": "2026-11-25T18:16:50.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.923Z"
+    "fetchedAt": "2026-11-29T10:43:46.514Z"
   },
   {
     "id": "b47c73df",
@@ -2505,7 +2541,7 @@
     "description": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data ce…",
     "pubDate": "2026-11-25T17:44:51.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "642cd114",
@@ -2601,7 +2637,7 @@
     "description": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ea…",
     "pubDate": "2026-11-25T16:00:59.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "0f2d8150",
@@ -2613,7 +2649,7 @@
     "description": "De janvier à septembre 2026, Microsoft, Alphabet, Amazon et Meta ont investi 99,7 % de la trésorerie que dégage leur activité, et prévoient de 720 à 740 milliards de dollars d'investissement sur l'année. Les revenus de l'IA, estimés entre 105 et 176…",
     "pubDate": "2026-11-25T14:29:54.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:35.389Z"
+    "fetchedAt": "2026-11-29T10:43:46.951Z"
   },
   {
     "id": "7adf817f",
@@ -2625,7 +2661,7 @@
     "description": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends…",
     "pubDate": "2026-11-25T14:12:33.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "926cb664",
@@ -2637,7 +2673,7 @@
     "description": "Adam Julien has a rule about Fridays. \"I never want to put anything live on a Friday and then be gone for the weekend,\" he says. He is a marketing coordinator at Panoramic Properties, with some programming experience and a background in game develop…",
     "pubDate": "2026-11-25T14:00:00.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-11-29T02:22:35.469Z"
+    "fetchedAt": "2026-11-29T10:43:47.118Z"
   },
   {
     "id": "c1fad532",
@@ -2649,7 +2685,7 @@
     "description": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others…",
     "pubDate": "2026-11-25T13:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.956Z"
+    "fetchedAt": "2026-11-29T10:43:46.526Z"
   },
   {
     "id": "a9fcb895",
@@ -2745,7 +2781,7 @@
     "description": "",
     "pubDate": "2026-11-25T10:22:09.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.931Z"
+    "fetchedAt": "2026-11-29T10:43:46.474Z"
   },
   {
     "id": "3e83b782",
@@ -2805,7 +2841,7 @@
     "description": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town…",
     "pubDate": "2026-11-25T10:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-11-29T02:22:34.909Z"
+    "fetchedAt": "2026-11-29T10:43:46.522Z"
   },
   {
     "id": "4be82a03",
@@ -2962,41 +2998,5 @@
     "pubDate": "2026-11-25T07:11:05.000Z",
     "category": "IA",
     "fetchedAt": "2026-11-27T14:04:31.717Z"
-  },
-  {
-    "id": "7c58bbc6",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "« L'IA est arrivée et m'a sauvé de mes lacunes » : quand l'IA vient en aide aux parents face ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ouest-france.fr/high-tech/intelligence-artificielle/lia-est-arrivee-et-ma-sauve-de-mes-lacunes-quand-lia-vient-en-aide-aux-parents-face-aux-devoirs-a3d8ddb6-cd5b-11f1-af51-804fa8efc454&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2UNn2qgXsBaH2aCgGZQuhv",
-    "description": "Au moment des devoirs, il y a maintenant l' intelligence artificielle entre les parents et les élèves. Utile pour donner un coup de main à ...",
-    "pubDate": "2026-11-25T07:07:45.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-11-25T11:52:22.578Z"
-  },
-  {
-    "id": "c5beeb7c",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Près d'un Français sur deux a déjà interrogé une intelligence artificielle sur sa santé et un ... - BFM",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/sante/video-pres-d-un-francais-sur-deux-a-deja-interroge-une-intelligence-artificielle-sur-sa-sante-et-un-sur-quatre-a-deja-par-la-suite-remis-en-question-le-diagnostic-du-medecin_VN-202611250262.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3uC22aRsRnHjpueIfbcEtn",
-    "description": "VIDÉO - Près d'un Français sur deux (48%) a déjà interrogé une intelligence artificielle sur sa santé. C'est ce que révèle une étude de Medadom ...",
-    "pubDate": "2026-11-25T07:04:17.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-11-25T11:52:22.578Z"
-  },
-  {
-    "id": "c3c43ddb",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "INFO BFM. Un utilisateur d'IA sur quatre a déjà remis en question le diagnostic d'un médecin ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/tech/intelligence-artificielle/info-bfm-un-utilisateur-d-ia-sur-quatre-a-deja-remis-en-question-le-diagnostic-d-un-medecin-selon-un-sondage_AN-202611250256.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3XwNlZ3h09jpbt34zYS4wm",
-    "description": "Dans un sondage Ifop pour Medadom, on apprend qu'un Français sur deux consulte un outil d' intelligence artificielle pour être conseillé en matière ...",
-    "pubDate": "2026-11-25T06:57:55.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-11-25T11:52:22.578Z"
   }
 ]
