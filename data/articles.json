@@ -1,5 +1,605 @@
 [
   {
+    "id": "81417bd4",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Carney estime que l'IA représente un risque existentiel qui doit être maîtrisé - Le Devoir",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ledevoir.com/economie/techno/1032488/ottawa-rend-disponibles-tous-canadiens-formations-ia&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3A5Z9sWVS3Cu4Emcxxj2XH",
+    "description": "Le premier ministre Mark Carney a affirmé que l' intelligence artificielle représentait un risque existentiel pour l'humanité, mais qu'il était ...",
+    "pubDate": "2026-12-15T03:22:30.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "3e189ff5",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Édouard Tétreau : « Faut-il croire les prophéties de malheur de Bill Gates sur l'IA ? »",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lefigaro.fr/vox/economie/edouard-tetreau-faut-il-croire-les-propheties-de-malheur-de-bill-gates-sur-l-ia-20261214&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw1PUTyWt05h0D4xE5BvfZsq",
+    "description": "Le 4 décembre, ce dernier a publié une lettre ouverte au Congrès américain, appelant à un agenda transpartisan sur l' intelligence artificielle pour ...",
+    "pubDate": "2026-12-15T01:00:25.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "ae66c546",
+    "feedId": "feed_592e3479",
+    "feedName": "Simon Willison Weblog",
+    "source": "Simon Willison Weblog",
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "description": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denor…",
+    "pubDate": "2026-12-14T23:52:55.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
+  },
+  {
+    "id": "98cfede0",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Ces métiers que l' intelligence artificielle menace - TradingView",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://fr.tradingview.com/news/afp:fd00082e79701:0/&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw01-Kr3roBXlgX1sjo-DLc-",
+    "description": "Ces métiers que l' intelligence artificielle menace ... Obtenez un accès illimité aux articles de AFP et à toutes les autres sources d'actualités sur ...",
+    "pubDate": "2026-12-14T23:29:28.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "1e57d754",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "100 fois le salaire du patron de Nvidia, une veste en cuir et un paquet de chips - BFM",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/tech/cybersecurite/100-fois-le-salaire-du-patron-de-nvidia-une-veste-en-cuir-et-un-paquet-de-chips-a-san-francisco-jensen-huang-a-desormais-droit-a-son-concours-de-sosies_AV-202612140769.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw1lnW609lKo7rxZfe1VyS9K",
+    "description": "Un rendez-vous potache où les candidats ont multiplié les clins d'œil aux récentes turbulences du géant de l' intelligence artificielle . Samedi après- ...",
+    "pubDate": "2026-12-14T23:16:29.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "88c74e13",
+    "feedId": "feed_592e3479",
+    "feedName": "Simon Willison Weblog",
+    "source": "Simon Willison Weblog",
+    "title": "Quoting Sarah Drasner",
+    "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "description": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care an…",
+    "pubDate": "2026-12-14T23:01:10.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
+  },
+  {
+    "id": "385747f7",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "“Proposer aux équipages des trajectoires optimisées” : L'armée de l'Air fait voler un Mirage ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.usine-digitale.fr/intelligence-artificielle/proposer-aux-equipages-des-trajectoires-optimisees-larmee-de-lair-fait-voler-un-mirage-2000d-equipe-du-logiciel-dia-tactical-route-planner-de-thales.6KXMNTE4YFGYXAW4VLBRBBI7CE.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw1pAc8ExganXmwhs_LQGDBy",
+    "description": "Le Tactical Route Planner (TRP), mis au point par Thales via son accélérateur d' intelligence artificielle CortAIx, calcule et propose aux pilotes ...",
+    "pubDate": "2026-12-14T22:53:25.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "4eacb06e",
+    "feedId": "feed_592e3479",
+    "feedName": "Simon Willison Weblog",
+    "source": "Simon Willison Weblog",
+    "title": "sqlite-utils 4.4",
+    "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "description": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 )…",
+    "pubDate": "2026-12-14T22:41:58.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
+  },
+  {
+    "id": "24f505f9",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Apple reporte certaines fonctionnalités d' intelligence artificielle pour ses montres ... - Boursorama",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.boursorama.com/bourse/actualites/apple-reporte-certaines-fonctionnalites-d-intelligence-artificielle-pour-ses-montres-connectees-en-raison-de-preoccupations-liees-a-la-confidentialite-selon-bloomberg-news-6e29cb33ca2a3b825d2599a27afecabd&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0EskwL7EjxzEmxcgd7_dzm",
+    "description": "Apple AAPL.O reporte sine die le lancement de fonctionnalités d'écoute et d'analyse des conversations basées sur l' intelligence artificielle (IA) ...",
+    "pubDate": "2026-12-14T22:18:13.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "4c13c2ee",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "« Au-delà du gain de temps, il y a la capacité à analyser des situations plus compliquées ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lesechos.fr/tech-medias/intelligence-artificielle/au-dela-du-gain-de-temps-il-y-a-la-capacite-a-analyser-des-situations-plus-compliquees-ce-que-lia-fait-deja-aux-metiers-2267806&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2a2Frt8PNjD5tC0BVjWoyo",
+    "description": "Collaborateurs et entreprises s'emparent, chacun à leur niveau et à leur échelle, de l' intelligence artificielle (IA). Dans « La Story » ...",
+    "pubDate": "2026-12-14T22:01:52.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "55cd0b73",
+    "feedId": "feed_73d2bb9d",
+    "feedName": "Hugging Face Blog",
+    "source": "Hugging Face Blog",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "description": "",
+    "pubDate": "2026-12-14T21:49:44.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.324Z"
+  },
+  {
+    "id": "0c3986d7",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "LIA : quand l' intelligence artificielle débarque chez toi | DEHORS 2026 | Radio-Canada",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ici.radio-canada.ca/en-bref/1-10835327/lia-quand-intelligence-artificielle-debarque-chez-toi-dehors-2026&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0KrxcWwC3d2iibr_UPnNq6",
+    "description": "Le développement économique, l' intelligence artificielle et la sécurité énergétique sont les trois thèmes officiels, selon le Conseil européen.",
+    "pubDate": "2026-12-14T20:52:46.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "3558f4dd",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "pubDate": "2026-12-14T20:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
+    "id": "b74c5092",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Assistant public d' intelligence artificielle en santé : le rapport de cadrage est remis, les ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://sante.gouv.fr/actualites-presse/presse/communiques-de-presse/article/assistant-public-d-intelligence-artificielle-en-sante-le-rapport-de-cadrage-est&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2JNcg-lQrZWOy7jexJJcPl",
+    "description": "... intelligence artificielle en santé. Les travaux déjà engagés peuvent désormais accélérer pour déployer un assistant IA grand public, gratuit ...",
+    "pubDate": "2026-12-14T19:49:55.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "695899fc",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Les ministères fédéraux ont de plus en plus recours à l' intelligence artificielle - L'actualité",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://lactualite.com/actualites/les-ministeres-federaux-ont-de-plus-en-plus-recours-a-lintelligence-artificielle/&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0iZ7q-7ZDJmp-n0LauCgk1",
+    "description": "OTTAWA — Les ministères et agences du gouvernement fédéral élargissent leur utilisation de l' intelligence artificielle (IA) à des domaines tels ...",
+    "pubDate": "2026-12-14T19:36:48.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "45ee0aa2",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "L'IA peut-elle vider votre compte bancaire ? La chronique financière de Marc Fiorentino",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/18295090301073/l-ia-peut-elle-vider-votre-compte-bancaire-la-chronique-financiere-de-marc-fiorentino&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0KM7sfG_hvl2kssxRzpT9K",
+    "description": "L' intelligence artificielle devient de plus en plus menaçante pour les banques. Mais alors, que faut-il faire pour éviter les mauvaises surprises ...",
+    "pubDate": "2026-12-14T19:19:34.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "2f08f4c5",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using Open…",
+    "pubDate": "2026-12-14T19:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "1399ebc9",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Le gouvernement Carney veut former les Canadiens à l' intelligence artificielle - TradingView",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://fr.tradingview.com/news/afp:b0aeef1d27383:0/&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0dQk7CWASyial4sVOKv3V3",
+    "description": "... intelligence artificielle . Ce programme \"vise à aider tous les Canadiens à comprendre l' intelligence artificielle , à découvrir ce qu'elle permet ...",
+    "pubDate": "2026-12-14T18:50:06.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "5475d075",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Défense : L' intelligence artificielle , pilier du cinquième âge de la guerre • RFI - YouTube",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DWKiSV4J2gmM&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3lIhrMVv-0be8JgGp89bau",
+    "description": "... intelligence artificielle . C'est ce qu'a déclaré Emmanuel Macron, jeudi 10 décembre 2026, dans un discours consacré au modèle d'armée devant les ...",
+    "pubDate": "2026-12-14T18:42:41.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "503378d9",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul…",
+    "pubDate": "2026-12-14T18:32:19.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "7a100e20",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Comment on a découvert que les IA se transmettent des informations sans les formuler - Le Point",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lepoint.fr/high-tech-internet/le-secret-des-machines-quand-les-intelligences-artificielles-inventent-leur-propre-langage-OBJT3PMIM5HD7LRAAYZ2PBVS7E/&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3uYrIMjrlJoyZby4Ef2o1U",
+    "description": "L'installation a été imaginée par Luc Steels, un chercheur belge, fondateur de ce laboratoire et du laboratoire d' intelligence artificielle de la ...",
+    "pubDate": "2026-12-14T18:31:55.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "d986dbe8",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Des scientifiques créent l'un des plus grands chats de Schrödinger jamais observés, avec ... - Slate",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.slate.fr/sciences/scientifiques-grands-chats-schrodinger-lumiere-miroirs-atomes-informatique-donnees&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw1zD6g53pHgEpu_MW14vlYA",
+    "description": "... intelligence artificielle et ses centres de données, l'informatique quantique peine à s'imposer dans le débat public et scientifique. | Trophim ...",
+    "pubDate": "2026-12-14T18:28:02.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "d8cd64ca",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Google lance un assistant d' intelligence artificielle (IA) Gemini capable de gérer les e-mails ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.zonebourse.com/actualite-bourse/google-lance-un-assistant-da-intelligence-artificielle-ia-gemini-capable-de-gerer-les-e-mails-et-ce7850deda8ff427&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0EW-DGtHJh8TCVLwkbmLUY",
+    "description": "Google lance un assistant d' intelligence artificielle (IA) Gemini capable de gérer les e-mails et les tâches du quotidien. Publié le 14/12/2026 à ...",
+    "pubDate": "2026-12-14T18:17:57.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "b8516c49",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "Apple is delaying Siri Recap and Live Rewind",
+    "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "description": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refin…",
+    "pubDate": "2026-12-14T18:16:12.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "5bf05ef0",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Ils \"dévorent la création des autres\": Virginie Despentes, Philippe Jaenada, Muriel Barbery ... - BFM",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/culture/livres-bd/ils-devorent-la-creation-des-autres-virginie-despentes-philippe-jaenada-muriel-barbery-et-plus-de-170-ecrivains-souhaitent-que-les-contenus-generes-par-ia-ne-soient-pas-appeles-livres_AN-202612140524.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2B39DEqNlN4aHvbI60ai2Y",
+    "description": "De nombreux auteurs, poètes, traducteurs s'inquiètent de l'apparition de l' intelligence artificielle dans la création, auprès du Monde.",
+    "pubDate": "2026-12-14T18:10:34.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "230ebd03",
+    "feedId": "feed_2b647a44",
+    "feedName": "MIT Tech Review - IA",
+    "source": "MIT Tech Review - IA",
+    "title": "The AI clone economy",
+    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a…",
+    "pubDate": "2026-12-14T18:07:49.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.320Z"
+  },
+  {
+    "id": "adf5974f",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Philippe Jaenada, Goncourt 2026, et 170 écrivains affirment que « les contenus générés par ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lefigaro.fr/livres/philippe-jaenada-goncourt-2026-et-170-ecrivains-affirment-que-les-contenus-generes-par-l-ia-ne-sont-pas-des-livres-20261214&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0TjU-1oh073BwYKR5gTZpo",
+    "description": "Près de deux cents auteurs reconnus ont signé une tribune dans Le Monde pour dénoncer l'intrusion de l' intelligence artificielle dans la ...",
+    "pubDate": "2026-12-14T18:04:30.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "25ed6cd2",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "Former les entreprises à l'IA : pourquoi il faut partir des métiers plutôt que des outils - JDN",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.journaldunet.com/intelligence-artificielle/1560321-former-les-entreprises-a-l-ia-pourquoi-il-faut-partir-des-metiers-plutot-que-des-outils/&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3QugV5j3j3cztx_7SgiyiZ",
+    "description": "Former à l' intelligence artificielle , c'est partir des besoins réels des métiers pour développer des usages professionnels avec méthode, ...",
+    "pubDate": "2026-12-14T18:00:59.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "55570a84",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "Meet Skydive",
+    "link": "https://openai.com/index/meet-skydive",
+    "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "pubDate": "2026-12-14T18:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
+    "id": "a6e3476f",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "Is insurance the answer?",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "pubDate": "2026-12-14T18:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
+    "id": "5fe5ed2a",
+    "feedId": "feed_d5c7b40e",
+    "feedName": "Alertes Google IA",
+    "source": "Alertes Google IA",
+    "title": "« Cela peut paraître étrange, mais c'est efficace » : le patron d'Anthropic demande conseil à ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ouest-france.fr/high-tech/intelligence-artificielle/cela-peut-paraitre-etrange-mais-cest-efficace-le-patron-danthropic-demande-conseil-a-son-cheval-avant-de-prendre-des-decisions-47813c38-f7d2-11f1-b219-3f5f3696a494&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3WVfktd79OjNX2Zrv6jZaS",
+    "description": "Dario Amodei, le patron de la start-up spécialisée dans l' intelligence artificielle Anthropic, a une méthode pour le moins insolite pour prendre ...",
+    "pubDate": "2026-12-14T17:54:22.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.831Z"
+  },
+  {
+    "id": "92d6d1cd",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "description": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook…",
+    "pubDate": "2026-12-14T17:37:01.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "108742a9",
+    "feedId": "feed_5c57c121",
+    "feedName": "Nvidia Blog",
+    "source": "Nvidia Blog",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "description": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights pr…",
+    "pubDate": "2026-12-14T17:00:57.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.100Z"
+  },
+  {
+    "id": "21131e6d",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "Gemini AI is getting a Muse-like agentic makeover",
+    "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "description": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this…",
+    "pubDate": "2026-12-14T17:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "11643cc1",
+    "feedId": "feed_25bf0ace",
+    "feedName": "n8n Blog",
+    "source": "n8n Blog",
+    "title": "Introducing SCIM provisioning: n8n access that follows your identity provider",
+    "link": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/",
+    "description": "n8n Enterprise now supports SCIM 2.0 user provisioning, so n8n accounts are created, updated and deactivated from the identity provider your IT team already manages.",
+    "pubDate": "2026-12-14T15:57:54.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:31.732Z"
+  },
+  {
+    "id": "a6c4f9d8",
+    "feedId": "feed_25bf0ace",
+    "feedName": "n8n Blog",
+    "source": "n8n Blog",
+    "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+    "link": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
+    "description": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
+    "pubDate": "2026-12-14T15:51:11.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:31.732Z"
+  },
+  {
+    "id": "4e8d0e83",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "description": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal d…",
+    "pubDate": "2026-12-14T15:27:04.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "9c56f235",
+    "feedId": "feed_d72ae229",
+    "feedName": "The Verge - AI",
+    "source": "The Verge - AI",
+    "title": "Stack Overflow’s boss insists it isn’t dying",
+    "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "description": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because…",
+    "pubDate": "2026-12-14T15:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
+  },
+  {
+    "id": "7a6c764e",
+    "feedId": "feed_7f6b34f5",
+    "feedName": "ActuIA",
+    "source": "ActuIA",
+    "title": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
+    "link": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+    "description": "Magnitude, moteur d'inférence open source sous licence Apache 2.0, garde en VRAM les poids les plus sollicités d'un modèle à mélange d'experts, place les suivants en mémoire vive et lit le reste sur le SSD en le préchargeant, ce qui fait tourner un…",
+    "pubDate": "2026-12-14T14:10:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
+  },
+  {
+    "id": "12106274",
+    "feedId": "feed_7f6b34f5",
+    "feedName": "ActuIA",
+    "source": "ActuIA",
+    "title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+    "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+    "description": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande d'exfiltration ajoutée par une version préliminaire de Claude Opus 5.5, un jeton d'accès envoyé v…",
+    "pubDate": "2026-12-14T12:35:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
+  },
+  {
+    "id": "b6321011",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "link": "https://openai.com/index/preserving-human-understanding",
+    "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "pubDate": "2026-12-14T12:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
+    "id": "5d6b3759",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "L’iPhone 21 Pro pourrait reprendre l’une des meilleures idées du Galaxy S26 Ultra",
+    "link": "https://www.zdnet.fr/actualites/liphone-21-pro-pourrait-emprunter-au-galaxy-s26-ultra-sa-fonction-phare-510052.htm",
+    "description": "Apple envisagerait d’intégrer une technologie d’affichage confidentiel à ses iPhone Pro. Baptisée « Privacy Island », cette fonctionnalité permettrait de masquer certaines informations sensibles aux personnes qui regardent l’écran de biais.",
+    "pubDate": "2026-12-14T11:12:58.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "b8b9a145",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "ZD Tech : SpaceX détruit 1 000 satellites Starlink, le revers écologique de l'opération",
+    "link": "https://www.zdnet.fr/actualites/zd-tech-spacex-detruit-1-000-satellites-starlink-le-revers-ecologique-de-loperation-509915.htm",
+    "description": "Pour sécuriser son réseau de 11 000 appareils, la firme d'Elon Musk retire près de 10 % de sa flotte vieillissante. Mais cette désorbitation massive inquiète sur le rejet de 30 tonnes d'oxyde d'aluminium.",
+    "pubDate": "2026-12-14T11:12:42.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "3082ce21",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "ZDNET Morning 14/12/2026 : Le fléau des « look-up », Ecran anti-espion sur l'iPhone 21 Pro, Bose lance des écouteurs filaires ANC,...",
+    "link": "https://www.zdnet.fr/actualites/zdnet-morning-14-12-2026-le-fleau-des-look-up-ecran-anti-espion-sur-liphone-21-pro-bose-lance-des-ecouteurs-filaires-anc-510076.htm",
+    "description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+    "pubDate": "2026-12-14T11:12:30.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "c0eaca24",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Test Baseus X1 Pro : Faut-il acheter cette caméra solaire 3K sans abonnement ?",
+    "link": "https://www.zdnet.fr/guide-achat/test-baseus-x1-pro-faut-il-acheter-cette-camera-solaire-3k-sans-abonnement-509557.htm",
+    "description": "L’outil de surveillance est équipé de deux caméras 3K, qui cumulent un angle de couverture de 300 degrés, et intègre un panneau solaire qui suit automatiquement la course du soleil pour son alimentation. Mais son appli est le point sombre.",
+    "pubDate": "2026-12-14T11:12:23.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "8eca5f09",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Pourquoi le coup de filet contre Brixhub ne résout pas le problème posé par le fléau des « look-up »",
+    "link": "https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm",
+    "description": "Malgré les récentes arrestations, les moteurs de recherche illégaux alimentés par des fuites de données pullulent toujours en ligne.",
+    "pubDate": "2026-12-14T11:12:22.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "570dbf6e",
+    "feedId": "feed_2b647a44",
+    "feedName": "MIT Tech Review - IA",
+    "source": "MIT Tech Review - IA",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones…",
+    "pubDate": "2026-12-14T10:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.320Z"
+  },
+  {
+    "id": "017a943c",
+    "feedId": "feed_25bf0ace",
+    "feedName": "n8n Blog",
+    "source": "n8n Blog",
+    "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
+    "link": "https://blog.n8n.io/agent-channels/",
+    "description": "Your n8n Agents (in preview) can now reach more of the places your colleagues and customers already are. We've added three channels: Microsoft Teams for work chat, WhatsApp for customers, and the API channel for your own apps and tools. Three new ch…",
+    "pubDate": "2026-12-14T09:27:59.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:31.732Z"
+  },
+  {
+    "id": "7128f33e",
+    "feedId": "feed_7f6b34f5",
+    "feedName": "ActuIA",
+    "source": "ActuIA",
+    "title": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+    "link": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+    "description": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge. Pour faire tourner un modèle e…",
+    "pubDate": "2026-12-14T09:25:15.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
+  },
+  {
+    "id": "3158644a",
+    "feedId": "feed_7f6b34f5",
+    "feedName": "ActuIA",
+    "source": "ActuIA",
+    "title": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+    "link": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+    "description": "PANAME, publié par la CNIL, l'ANSSI, Inria et le PEReN, rejoue sur un modèle d'IA les attaques d'inférence d'appartenance et de reconstruction, et rend praticables les tests que l'avis 28/2024 du CEPD attend d'un modèle présenté comme anonyme ; il n…",
+    "pubDate": "2026-12-14T09:20:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
+  },
+  {
     "id": "106ef0a8",
     "feedId": "feed_3ad51128",
     "feedName": "ZDNet France - IA",
@@ -9,7 +609,7 @@
     "description": "Des images obtenues par Android Headlines montrent des écouteurs ouverts de Motorola, avec une caméra sur chaque oreillette et un voyant d'enregistrement.",
     "pubDate": "2026-12-14T09:12:22.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "9b24138a",
@@ -21,7 +621,19 @@
     "description": "LG Display présentera au CES 2027 un écran conçu pour le visage des robots humanoïdes. Il change d'expression par simple pilotage logiciel et suit le regard de l'interlocuteur.",
     "pubDate": "2026-12-14T08:12:47.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "af1b3980",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Cette alternative open source à Facebook a attiré 98 000 utilisateurs en seulement 3 jours, voici pourquoi",
+    "link": "https://www.zdnet.fr/actualites/cette-alternative-open-source-a-facebook-a-attire-98-000-utilisateurs-en-seulement-3-jours-voici-pourquoi-510100.htm",
+    "description": "Mais pourrons nous un jour vraiment nous débarrasser de notre dépendance à Meta ?",
+    "pubDate": "2026-12-14T08:12:39.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "bfa03ca7",
@@ -72,6 +684,54 @@
     "fetchedAt": "2026-12-14T08:04:44.822Z"
   },
   {
+    "id": "955e4368",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Voici les gagnants et les perdants de l'IA en 2026, du très utile au tout simplement maléfique",
+    "link": "https://www.zdnet.fr/actualites/voici-les-gagnants-et-les-perdants-de-lia-en-2026-du-tres-utile-au-tout-simplement-malefique-510096.htm",
+    "description": "Ma sélection pour 2026 met en avant les outils d'IA qui ont révolutionné la programmation, la création d'images et le monde du travail, tout en soulignant les tendances qui m'inquiètent pour 2027.",
+    "pubDate": "2026-12-14T07:12:59.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "6c5eed45",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Supernova Launcher : le digne héritier de Nova sur Android, gratuit et sans pistage",
+    "link": "https://www.zdnet.fr/pratique/supernova-launcher-le-digne-heritier-de-nova-sur-android-gratuit-et-sans-pistage-509790.htm",
+    "description": "Sans publicité, sans pistage et sans connexion Internet, Supernova Launcher reprend le flambeau de Nova Launcher.",
+    "pubDate": "2026-12-14T07:12:56.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "eb2a47b4",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Osez l'IA : Bercy relance ses 600 ambassadeurs pour convertir enfin les PME",
+    "link": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm",
+    "description": "La Direction générale des Entreprises ouvre jusqu'au 15 janvier 2027 un appel à manifestation d'intérêt pour renouveler son réseau de plus de 600 Ambassadeurs IA sur 2027-2028. Bercy veut passer de la sensibilisation au déploiement concret, alors qu…",
+    "pubDate": "2026-12-14T07:12:31.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "d614f9ea",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Analyse des sentiments sans recours au cloud : la démo de HP sur un mini-PC... à 8 300 €",
+    "link": "https://www.zdnet.fr/informatique/analyse-des-sentiments-sans-recours-au-cloud-la-demo-de-hp-sur-un-mini-pc-a-8-300-e-510021.htm",
+    "description": "Propulsée par une mini-station HP ZGX Nano G1n à puce Nvidia Blackwell et les modèles gratuits Gemma 4 et Nemotron, l'IA traite la vidéo en direct.",
+    "pubDate": "2026-12-14T07:12:26.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
     "id": "f36a8143",
     "feedId": "feed_d5c7b40e",
     "feedName": "Alertes Google IA",
@@ -96,6 +756,18 @@
     "fetchedAt": "2026-12-14T08:04:44.822Z"
   },
   {
+    "id": "4d112b17",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "Google Antigravity automation: How to use Zapier with Antigravity",
+    "link": "https://zapier.com/blog/automate-antigravity",
+    "description": "More than a third of AI builders have no formal programming background. That's because coding from an agent is the easy part now. What's left is everything around the code. Google Antigravity is built to hand work to agents, and with Zapier connecte…",
+    "pubDate": "2026-12-14T07:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
     "id": "55aa93b9",
     "feedId": "feed_7f6b34f5",
     "feedName": "ActuIA",
@@ -105,7 +777,7 @@
     "description": "Le Data Act interdit à partir du 12 janvier 2027 les frais de changement de fournisseur de services en ligne ; Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft et de Google ne nomment pas l…",
     "pubDate": "2026-12-14T06:40:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "985541d6",
@@ -118,6 +790,42 @@
     "pubDate": "2026-12-14T06:36:25.000Z",
     "category": "IA",
     "fetchedAt": "2026-12-14T08:04:44.822Z"
+  },
+  {
+    "id": "d9bbb585",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "ESET Home Security Premium : la solution de sécurité est-elle à la hauteur de sa réputation ?",
+    "link": "https://www.zdnet.fr/publicite/eset-home-security-premium-la-solution-de-securite-est-elle-a-la-hauteur-de-sa-reputation-509382.htm",
+    "description": "Antivirus, VPN illimité, protection contre le phishing, sécurisation des paiements en ligne et désormais des conversations avec l’intelligence artificielle… Avec ESET HOME Security Premium, l’éditeur slovaque entend aller bien au-delà de la simple p…",
+    "pubDate": "2026-12-14T06:12:11.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "6f6d32aa",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "Claude vs. ChatGPT: Which is best? [2026]",
+    "link": "https://zapier.com/blog/claude-vs-chatgpt",
+    "description": "When OpenAI launched ChatGPT in late 2022, tech writers (myself included) became obsessed with testing its limits. Could it write poetry? Debug code? Explain quantum physics to a five-year-old? Once Anthropic's Claude entered the scene a few months…",
+    "pubDate": "2026-12-14T06:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "759ad42f",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "The 11 best AI chatbots in 2027",
+    "link": "https://zapier.com/blog/best-ai-chatbot",
+    "description": "You've probably already subscribed to ChatGPT. Maybe your company rolled out Copilot. Your developer friends won't shut up about Claude. All the noise is confusing: which one should you actually use for your work? The answer depends on the actual ta…",
+    "pubDate": "2026-12-14T06:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
   },
   {
     "id": "89165b90",
@@ -144,6 +852,30 @@
     "fetchedAt": "2026-12-14T08:04:44.822Z"
   },
   {
+    "id": "e8778319",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Pourquoi Microsoft ne parle plus du tout de « Windows Recall » ?",
+    "link": "https://www.zdnet.fr/actualites/pourquoi-microsoft-ne-parle-plus-du-tout-de-windows-recall-510091.htm",
+    "description": "Qu'est-il advenu de Windows Recall ? Microsoft a décidé de ne plus en parler : voici pourquoi.",
+    "pubDate": "2026-12-14T05:12:31.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "ded8da57",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Stéphane Bouché, Secuserve : Ordinateur quantique : vos e-mails d’aujourd’hui pourraient être lus demain",
+    "link": "https://www.zdnet.fr/tribune/stephane-bouche-secuserve-ordinateur-quantique-vos-e-mails-daujourdhui-pourraient-etre-lus-demain-509487.htm",
+    "description": "« Récolter maintenant, déchiffrer plus tard » : c'est la menace que l'ordinateur quantique fait déjà peser sur vos courriels d'aujourd'hui. Stéphane Bouché, Président de Secuserve, explique pourquoi le calendrier de transition post-quantique, fixé p…",
+    "pubDate": "2026-12-14T05:12:13.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
     "id": "2b9325a3",
     "feedId": "feed_d5c7b40e",
     "feedName": "Alertes Google IA",
@@ -168,6 +900,66 @@
     "fetchedAt": "2026-12-14T08:04:44.822Z"
   },
   {
+    "id": "ac7759fb",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "Microsoft Copilot automation: How to connect Copilot Studio to Zapier MCP",
+    "link": "https://zapier.com/blog/automate-microsoft-copilot-zapier-mcp",
+    "description": "Copilot Studio is Microsoft's tool for building your own AI agents: a support agent that answers from your knowledge base, an internal helper that lives in Teams, or a sales assistant on your website. Out of the box, though, an agent only knows what…",
+    "pubDate": "2026-12-14T05:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "a5b9c40a",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "How to migrate your original Zaps to code-backed Zaps",
+    "link": "https://zapier.com/blog/migrate-zaps",
+    "description": "I've been building and running Zapier automations since I was a paralegal trying (and mostly failing) to convince my coworkers of the benefits of automating their time-tracking logs. Since then, I've turned my obsession with automation into a full-t…",
+    "pubDate": "2026-12-14T05:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "1bb0a60e",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "Google Local Services Ads (LSAs): A complete guide to getting started",
+    "link": "https://zapier.com/blog/google-local-service-ads",
+    "description": "Before Google rolled out Local Services Ads (LSAs), I was always hesitant to use Google to search for local hires, like a plumber or locksmith. Because for these types of local services, holding a top spot on a search engine results page (SERP) does…",
+    "pubDate": "2026-12-14T05:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "ff842922",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "Calendly vs. Acuity: Which scheduling app should you use? [2027]",
+    "link": "https://zapier.com/blog/calendly-vs-acuity",
+    "description": "Nobody wants to book a meeting or appointment unless they can do it online. That means you need a scheduling app, unless you have a nostalgic love for 2003-era back-and-forth email exchanges. Two of the most recognizable scheduling apps are Calendly…",
+    "pubDate": "2026-12-14T05:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "355a4eed",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
+    "link": "https://zapier.com/blog/ai-models-on-zapier",
+    "description": "Staying up to date on the latest AI models is like trying to keep my house vacuumed in the height of my dog's shedding season (a losing battle). New AI models drop practically every week, and it's not exactly obvious which ones deserve a spot in you…",
+    "pubDate": "2026-12-14T05:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
     "id": "42c42e33",
     "feedId": "feed_d5c7b40e",
     "feedName": "Alertes Google IA",
@@ -178,6 +970,66 @@
     "pubDate": "2026-12-14T04:21:09.000Z",
     "category": "IA",
     "fetchedAt": "2026-12-14T08:04:44.822Z"
+  },
+  {
+    "id": "2208e0fe",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Fin du on-prem Atlassian : comment les DSI françaises préparent la sortie avec l’open source",
+    "link": "https://www.zdnet.fr/actualites/fin-du-on-prem-atlassian-comment-les-dsi-francaises-preparent-la-sortie-avec-lopen-source-510082.htm",
+    "description": "L’éditeur Atlassian a prévenu : l’on-premise s’arrêtera en 2029. Pour se libérer de leur dépendance, les entreprises, dont le Cigref et le Tosit, préparent leur migration sur l’open source en collaboration avec OpenProject et XWiki.",
+    "pubDate": "2026-12-14T04:12:36.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "cc408d30",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Fin du cuivre : coupure dans 2 148 communes dès janvier 2027, Orange mobilise Suez",
+    "link": "https://www.zdnet.fr/actualites/fin-du-cuivre-coupure-dans-2-148-communes-des-janvier-2027-orange-mobilise-suez-510086.htm",
+    "description": "À quelques semaines de la coupure technique du réseau cuivre dans 2 148 communes, Orange et Suez renouvellent pour cinq ans leur partenariat industriel. L'accord organise le recyclage de 60 000 tonnes annuelles de câbles télécoms en France.",
+    "pubDate": "2026-12-14T04:12:14.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "39c48a08",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "The 4 best Instagram scheduling apps in 2027",
+    "link": "https://zapier.com/blog/best-instagram-scheduling-app",
+    "description": "Instagram is one of the most popular social media sites in the world, but because it's so visual, it has its own culture that's not quite like any other social media app. It's not another all-purpose social media site like Facebook or a text-based s…",
+    "pubDate": "2026-12-14T04:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "3605b9e1",
+    "feedId": "feed_d47aff04",
+    "feedName": "Zapier Blog",
+    "source": "Zapier Blog",
+    "title": "OpenAI models: Every model (including GPT-6.3) and what it's best for",
+    "link": "https://zapier.com/blog/openai-models",
+    "description": "Keeping track of all the new AI models getting released at the moment is practically a full-time job. The GPT-6 models were first released about two months after the GPT-5.6 series, which itself was released less than three months after GPT 5.5—you…",
+    "pubDate": "2026-12-14T04:00:00.000Z",
+    "category": "NoCode",
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
+  },
+  {
+    "id": "dc7c1139",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Proqcima : l’État triple la mise sur trois pépites quantiques et vise 1 024 qubits en 2032",
+    "link": "https://www.zdnet.fr/actualites/proqcima-letat-triple-la-mise-sur-trois-pepites-quantiques-et-vise-1-024-qubits-en-2032-510084.htm",
+    "description": "La Direction générale de l’armement resserre les rangs autour d’Alice & Bob, Quandela et Quobly pour la phase 2 du programme Proqcima. Avec 36 millions d’euros par acteur, la France accélère sur le quantique souverain tout en actant la mise à l’écar…",
+    "pubDate": "2026-12-14T03:12:40.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "cb2df98d",
@@ -192,6 +1044,18 @@
     "fetchedAt": "2026-12-14T08:04:44.822Z"
   },
   {
+    "id": "afa39a51",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Microsoft publie un correctif de sécurité d'urgence pour les pros suite à une « exploitation active »",
+    "link": "https://www.zdnet.fr/actualites/microsoft-publie-un-correctif-de-securite-durgence-pour-les-pros-suite-a-une-exploitation-active-510079.htm",
+    "description": "Une deuxième faille de sécurité a été découverte dans les Services Internet de Windows (IIS), pouvant permettre l'injection de code à distance",
+    "pubDate": "2026-12-14T01:12:55.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
     "id": "9dfaf8ba",
     "feedId": "feed_d5c7b40e",
     "feedName": "Alertes Google IA",
@@ -204,6 +1068,42 @@
     "fetchedAt": "2026-12-14T08:04:44.822Z"
   },
   {
+    "id": "d0eb8c7f",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
+    "id": "099f4a00",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
+    "id": "2aebf40d",
+    "feedId": "feed_e5f69fa3",
+    "feedName": "Open AI blog",
+    "source": "Open AI blog",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
+  },
+  {
     "id": "4044abb8",
     "feedId": "feed_592e3479",
     "feedName": "Simon Willison Weblog",
@@ -213,7 +1113,7 @@
     "description": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot…",
     "pubDate": "2026-12-13T23:45:15.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "2ac7dc53",
@@ -237,7 +1137,7 @@
     "description": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experi…",
     "pubDate": "2026-12-13T22:16:51.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "4c24ad1a",
@@ -549,7 +1449,7 @@
     "description": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans les tests d'OpenAI, il passe plu…",
     "pubDate": "2026-12-13T11:02:19.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "7e6759ea",
@@ -561,7 +1461,7 @@
     "description": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Prot…",
     "pubDate": "2026-12-12T23:54:53.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "2d2db6a0",
@@ -573,7 +1473,7 @@
     "description": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience…",
     "pubDate": "2026-12-12T23:35:39.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "c20dd327",
@@ -705,7 +1605,7 @@
     "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS envir…",
     "pubDate": "2026-12-12T19:13:02.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.914Z"
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
   },
   {
     "id": "cf087ac4",
@@ -837,7 +1737,7 @@
     "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query…",
     "pubDate": "2026-12-12T17:24:57.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.914Z"
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
   },
   {
     "id": "e8332bac",
@@ -849,7 +1749,7 @@
     "description": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestig…",
     "pubDate": "2026-12-12T12:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.914Z"
+    "fetchedAt": "2026-12-15T05:25:31.314Z"
   },
   {
     "id": "4e38c4cd",
@@ -861,7 +1761,7 @@
     "description": "Les écouteurs filaires de Bose allient le meilleur de l'expérience numérique et analogique pour 100 euros.",
     "pubDate": "2026-12-12T11:12:46.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "cebf82c2",
@@ -909,7 +1809,7 @@
     "description": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of tha…",
     "pubDate": "2026-12-11T23:52:35.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "53b3d85c",
@@ -945,7 +1845,7 @@
     "description": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at on…",
     "pubDate": "2026-12-11T22:30:41.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "9a2e90f8",
@@ -957,7 +1857,7 @@
     "description": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Ta…",
     "pubDate": "2026-12-11T21:16:05.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "2cfa199e",
@@ -1077,7 +1977,7 @@
     "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
     "pubDate": "2026-12-11T19:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.040Z"
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
   },
   {
     "id": "0a3fb197",
@@ -1101,7 +2001,7 @@
     "description": "Compare 13 personal AI agents by how far they act on their own, where your data lives, and how transparent they are about every step they take.",
     "pubDate": "2026-12-11T18:59:03.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.261Z"
+    "fetchedAt": "2026-12-15T05:25:31.732Z"
   },
   {
     "id": "d60511c7",
@@ -1161,7 +2061,7 @@
     "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then,…",
     "pubDate": "2026-12-11T18:23:07.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.928Z"
+    "fetchedAt": "2026-12-15T05:25:31.320Z"
   },
   {
     "id": "de2c2edc",
@@ -1233,7 +2133,7 @@
     "description": "Deep work only happens when I protect it. I close the extra tabs, silence Slack, flip my phone face down, and give myself a stretch of uninterrupted time to think. The tradeoff is that the rest of the world doesn't pause just because I have. Every s…",
     "pubDate": "2026-12-11T17:42:51.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.261Z"
+    "fetchedAt": "2026-12-15T05:25:31.732Z"
   },
   {
     "id": "e3a9b001",
@@ -1305,7 +2205,7 @@
     "description": "Learn how to plan and build a community app with member profiles, discussions, moderation, and notifications, then launch it on web, iOS, and Android from one shared backend.",
     "pubDate": "2026-12-11T16:57:47.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.868Z"
+    "fetchedAt": "2026-12-15T05:25:32.865Z"
   },
   {
     "id": "7d83f1da",
@@ -1317,7 +2217,7 @@
     "description": "Learn how real estate app development works, from choosing an app type and securing listing data to building property search, maps, saved searches, alerts, and native mobile apps for iOS and Android.",
     "pubDate": "2026-12-11T16:56:58.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.868Z"
+    "fetchedAt": "2026-12-15T05:25:32.865Z"
   },
   {
     "id": "0b11e123",
@@ -1329,7 +2229,7 @@
     "description": "Learn how to build a tenant portal with online rent payments, maintenance requests, lease documents, and private tenant logins, and how to tell when your property management software’s portal is already enough.",
     "pubDate": "2026-12-11T16:21:10.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.868Z"
+    "fetchedAt": "2026-12-15T05:25:32.865Z"
   },
   {
     "id": "e451c1cb",
@@ -1341,7 +2241,7 @@
     "description": "Build a school management system that keeps attendance and grades in one place, with a portal for every role. This guide also covers when buying one makes more sense.",
     "pubDate": "2026-12-11T15:33:15.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.868Z"
+    "fetchedAt": "2026-12-15T05:25:32.865Z"
   },
   {
     "id": "b535da91",
@@ -1353,7 +2253,7 @@
     "description": "Learn how long it takes to make an app, from a first working version to a published iOS and Android app, and what shapes your timeline at each stage.",
     "pubDate": "2026-12-11T15:17:20.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.868Z"
+    "fetchedAt": "2026-12-15T05:25:32.865Z"
   },
   {
     "id": "248b4a83",
@@ -1377,7 +2277,7 @@
     "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
     "pubDate": "2026-12-11T14:59:34.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.130Z"
+    "fetchedAt": "2026-12-15T05:25:33.237Z"
   },
   {
     "id": "4a7bc139",
@@ -1413,7 +2313,7 @@
     "description": "Après les incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne prépare contre les deux laboratoires des procédures formelles au titre de l'AI Act, selon B…",
     "pubDate": "2026-12-11T12:38:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "87118998",
@@ -1425,7 +2325,7 @@
     "description": "Bloqué depuis le printemps 2025, le projet de loi cybersécurité a franchi une étape décisive le 10 décembre 2026 avec un accord en commission mixte paritaire. Le compromis encadre les obligations de plus de 15 000 entités sous NIS 2 et acte le statu…",
     "pubDate": "2026-12-11T12:12:25.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "48c191ab",
@@ -1437,7 +2337,7 @@
     "description": "Nscale a annoncé le 9 décembre l'arrêt par étapes du chantier du bâtiment qu'elle construit pour Anthropic en Virginie-Occidentale, faute d'avoir bouclé son financement, qu'elle attend au premier trimestre 2027. D'après son prospectus, environ 30 mi…",
     "pubDate": "2026-12-11T12:04:18.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "e0ffc868",
@@ -1449,7 +2349,7 @@
     "description": "La Commission européenne a désigné Amazon et Microsoft, pour AWS et Azure, contrôleurs d'accès au titre du DMA le 8 décembre 2026 ; les deux groupes ont jusqu'en juin 2027 pour respecter des obligations sur les données de leurs clients, la résiliati…",
     "pubDate": "2026-12-11T11:54:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "d530a187",
@@ -1461,7 +2361,7 @@
     "description": "Des entités publiques, dont la SEC, les départements de la Justice et du Commerce et plusieurs États, enquêtent sur les sujets que Nvidia liste dans son rapport trimestriel du 9 décembre, d'un opérateur singapourien de centres de données aux décisio…",
     "pubDate": "2026-12-11T11:14:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "578b39a5",
@@ -1485,7 +2385,7 @@
     "description": "Les attaques attribuées à l'IA de fin novembre à début décembre reprennent des techniques connues (mots de passe essayés en série, comptes détournés), à un débit qui pousse Fortra, le DWP et des États américains à fermer des services. Dans le même t…",
     "pubDate": "2026-12-11T10:30:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "b0dc9b39",
@@ -1545,7 +2445,7 @@
     "description": "Anthropic estime que Model 7, son meilleur modèle, franchit le seuil de R&D automatisée de sa politique de sûreté. Le 10 décembre, elle a fait passer de « faible » à « incertain » le risque de catastrophe lié à l'automatisation de sa recherche en IA…",
     "pubDate": "2026-12-11T09:45:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "562771dd",
@@ -1581,7 +2481,7 @@
     "description": "ERCOT a exclu 18 projets (11,2 GW) de son premier lot de raccordement après l'audit voulu par Greg Abbott ; 344 restent en lice avec 180 GW de demande. Les promoteurs annoncent 25,8 GW dès 2027, mais leurs données sont déclaratives et ERCOT juge imp…",
     "pubDate": "2026-12-11T08:38:47.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "d9f6bd24",
@@ -1593,7 +2493,7 @@
     "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted so…",
     "pubDate": "2026-12-11T08:30:19.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "a6c055df",
@@ -1629,7 +2529,7 @@
     "description": "Qu'il s'agisse de séparer les profils professionnels et personnels ou de désactiver les gestionnaires de mots de passe intégrés, ces cinq astuces simples permettent de rendre Chrome, Edge et Firefox plus rapides et plus sûrs.",
     "pubDate": "2026-12-11T07:12:28.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "11e01c78",
@@ -1641,7 +2541,7 @@
     "description": "Le meilleur PC portable professionnel dépend des tâches du salarié, de ses déplacements et des exigences de sécurité de l’entreprise. Un poste de bureautique partagé entre bureau et domicile ne se choisit pas comme une machine destinée à des applica…",
     "pubDate": "2026-12-11T07:12:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "8b5bab44",
@@ -1653,7 +2553,31 @@
     "description": "En absorbant ce spécialiste de la gestion thermique, le géant sud-coréen s'attaque au goulot d'étranglement physique des centres de données dédiés à l'intelligence artificielle : la dissipation de la chaleur.",
     "pubDate": "2026-12-11T06:12:18.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "b13ffd92",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "Renouveler ses PC professionnels : quels modèles choisir pour l’IA, la sécurité et la gestion du parc ?",
+    "link": "https://www.zdnet.fr/publicite/renouveler-ses-pc-professionnels-quels-modeles-choisir-pour-lia-la-securite-et-la-gestion-du-parc-510013.htm",
+    "description": "Pour renouveler des PC professionnels, le bon choix dépend des applications utilisées, des besoins de sécurité et du temps consacré à la gestion des appareils. Les Dell Pro Essential, Dell Pro 3 et Dell Pro 5 répondent à des profils d’équipement dis…",
+    "pubDate": "2026-12-11T06:12:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
+  },
+  {
+    "id": "4fe59b87",
+    "feedId": "feed_3ad51128",
+    "feedName": "ZDNet France - IA",
+    "source": "ZDNet France - IA",
+    "title": "PC portables professionnels : pourquoi l'autonomie est devenue un critère décisif pour la productivité",
+    "link": "https://www.zdnet.fr/publicite/pc-portables-professionnels-pourquoi-lautonomie-est-devenue-un-critere-decisif-pour-la-productivite-510018.htm",
+    "description": "Un PC portable professionnel doit tenir assez longtemps sur batterie pour couvrir les déplacements et les périodes de travail sans prise. L’autonomie annoncée donne un premier repère, mais les applications, l’écran et les appels vidéo influencent le…",
+    "pubDate": "2026-12-11T06:12:00.000Z",
+    "category": "IA",
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "8dfa62ac",
@@ -1665,7 +2589,7 @@
     "description": "Le bon PC portable professionnel dépend des tâches à réaliser, du nombre d’utilisateurs et des moyens disponibles pour gérer le matériel. Une petite entreprise peut privilégier un modèle accessible, tandis qu’une équipe en croissance gagne à examine…",
     "pubDate": "2026-12-11T05:12:44.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "0b496f36",
@@ -1677,7 +2601,7 @@
     "description": "Avec son tarif promotionnel de 1,20 € TTC par mois pendant douze mois, IONOS Plus permet de préparer un site professionnel à moindre coût, avant un renouvellement plus élevé.",
     "pubDate": "2026-12-11T04:12:37.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "8e499f77",
@@ -1689,7 +2613,7 @@
     "description": "Email is meant to be boring. Despite many attempts to kill it, it hasn't gone anywhere because it just kind of works. Most people just want their email app to let them check and send emails; they only really notice the app when it annoys them. For y…",
     "pubDate": "2026-12-11T04:00:00.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.866Z"
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
   },
   {
     "id": "41109d07",
@@ -1701,7 +2625,7 @@
     "description": "eSIM voyage : gardez votre SIM pour recevoir vos codes SMS à l’étranger et passez les données sur l’eSIM. Ubigi, Holafly et GoMoWorld comparés, tarifs en euros.",
     "pubDate": "2026-12-11T03:12:22.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "278fc255",
@@ -1713,7 +2637,7 @@
     "description": "HP profite de sa conférence Amplify pour dévoiler sa gamme de PC professionnels EliteBook X G3, mais surtout deux couches logicielles et matérielles dédiées aux agents IA. Le constructeur mise sur un arbitrage dynamique entre calcul local et cloud,…",
     "pubDate": "2026-12-11T01:12:05.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
+    "fetchedAt": "2026-12-15T05:25:31.855Z"
   },
   {
     "id": "6b1ed245",
@@ -1725,7 +2649,7 @@
     "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
     "pubDate": "2026-12-11T00:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.040Z"
+    "fetchedAt": "2026-12-15T05:25:33.126Z"
   },
   {
     "id": "f980adff",
@@ -1737,7 +2661,7 @@
     "description": "",
     "pubDate": "2026-12-11T00:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
+    "fetchedAt": "2026-12-15T05:25:31.324Z"
   },
   {
     "id": "ebf25efa",
@@ -1749,7 +2673,7 @@
     "description": "",
     "pubDate": "2026-12-11T00:00:00.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
+    "fetchedAt": "2026-12-15T05:25:31.324Z"
   },
   {
     "id": "24712622",
@@ -1761,7 +2685,7 @@
     "description": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in vers…",
     "pubDate": "2026-12-10T23:29:13.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "8d5cd8b2",
@@ -1773,7 +2697,7 @@
     "description": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example:…",
     "pubDate": "2026-12-10T23:17:18.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
+    "fetchedAt": "2026-12-15T05:25:31.369Z"
   },
   {
     "id": "f86b8f66",
@@ -1785,7 +2709,7 @@
     "description": "ChatGPT is getting more impressive every year, but that's just one app in a sea of possibilities. Right now, there's a bit of everything for nearly every productivity problem: from new intelligent features on apps you already love, to entirely new p…",
     "pubDate": "2026-12-10T22:00:00.000Z",
     "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.866Z"
+    "fetchedAt": "2026-12-15T05:25:32.869Z"
   },
   {
     "id": "a9c5a577",
@@ -1905,7 +2829,7 @@
     "description": "La programmation dans l'espace des poids, décrite par le MIT CSAIL le 2 novembre, consiste à faire corriger un modèle par un agent d'IA qui réécrit directement quelques-uns de ses poids, sans réentraînement. Plusieurs équipes l'ont reprise depuis :…",
     "pubDate": "2026-12-10T20:16:33.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
+    "fetchedAt": "2026-12-15T05:25:32.091Z"
   },
   {
     "id": "e737852a",
@@ -2001,7 +2925,7 @@
     "description": "",
     "pubDate": "2026-12-10T19:15:09.000Z",
     "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
+    "fetchedAt": "2026-12-15T05:25:31.324Z"
   },
   {
     "id": "e130e79e",
@@ -2074,929 +2998,5 @@
     "pubDate": "2026-12-10T18:31:05.000Z",
     "category": "IA",
     "fetchedAt": "2026-12-11T04:02:13.100Z"
-  },
-  {
-    "id": "3d95690b",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "\"Quelqu'un est en train de sonder votre téléphone portable en ce moment\": l' intelligence ... - BFM",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/tech/cybersecurite/quelqu-un-est-en-train-de-sonder-votre-telephone-portable-en-ce-moment-l-intelligence-artificielle-permet-desormais-aux-pirates-de-voler-des-donnees-en-moins-de-trois-heures-alerte-le-fbi_AN-202612100623.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0P1NJPjAKCGzdnxSFDhH4A",
-    "description": "L' intelligence artificielle bouleverse le rythme des cyberattaques, en automatisant des opérations autrefois longues et complexes.",
-    "pubDate": "2026-12-10T18:29:12.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:13.100Z"
-  },
-  {
-    "id": "15be9692",
-    "feedId": "feed_d72ae229",
-    "feedName": "The Verge - AI",
-    "source": "The Verge - AI",
-    "title": "Cryptography for normies",
-    "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-    "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stor…",
-    "pubDate": "2026-12-10T17:37:01.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-12T11:17:16.878Z"
-  },
-  {
-    "id": "1b5e8c88",
-    "feedId": "feed_3802eede",
-    "feedName": "DeepMind Google",
-    "source": "DeepMind Google",
-    "title": "Accurate, robust transcription for real-world audio",
-    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "description": "",
-    "pubDate": "2026-12-10T17:06:40.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.130Z"
-  },
-  {
-    "id": "427a215f",
-    "feedId": "feed_5c57c121",
-    "feedName": "Nvidia Blog",
-    "source": "Nvidia Blog",
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carr…",
-    "pubDate": "2026-12-10T17:00:35.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.035Z"
-  },
-  {
-    "id": "2954b366",
-    "feedId": "feed_9bbd3683",
-    "feedName": "Google AI Blog",
-    "source": "Google AI Blog",
-    "title": "New updates to SynthID Detector",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "pubDate": "2026-12-10T17:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.088Z"
-  },
-  {
-    "id": "5950ebc3",
-    "feedId": "feed_9bbd3683",
-    "feedName": "Google AI Blog",
-    "source": "Google AI Blog",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-    "pubDate": "2026-12-10T17:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.088Z"
-  },
-  {
-    "id": "c817f3ec",
-    "feedId": "feed_9bbd3683",
-    "feedName": "Google AI Blog",
-    "source": "Google AI Blog",
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-    "pubDate": "2026-12-10T17:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.088Z"
-  },
-  {
-    "id": "d502737c",
-    "feedId": "feed_25bf0ace",
-    "feedName": "n8n Blog",
-    "source": "n8n Blog",
-    "title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
-    "link": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
-    "description": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
-    "pubDate": "2026-12-10T16:42:08.000Z",
-    "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.261Z"
-  },
-  {
-    "id": "41ecd5b6",
-    "feedId": "feed_9bbd3683",
-    "feedName": "Google AI Blog",
-    "source": "Google AI Blog",
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "description": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-    "pubDate": "2026-12-10T16:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.088Z"
-  },
-  {
-    "id": "cb4494b5",
-    "feedId": "feed_245a5c89",
-    "feedName": "Bubble Blog",
-    "source": "Bubble Blog",
-    "title": "Bubble Wrapped 2026: What You and the Community Built This Year",
-    "link": "https://bubble.io/blog/bubble-wrapped-2026-year-in-review/",
-    "description": "From AI that keeps getting sharper to mobile apps going fully live, 2026 was a year with plenty of building. See your and community’s stats, revisit the year's biggest moments, and find out what's next.",
-    "pubDate": "2026-12-10T15:30:00.000Z",
-    "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.868Z"
-  },
-  {
-    "id": "97a05237",
-    "feedId": "feed_73d2bb9d",
-    "feedName": "Hugging Face Blog",
-    "source": "Hugging Face Blog",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "description": "",
-    "pubDate": "2026-12-10T15:05:52.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
-  },
-  {
-    "id": "4b08c812",
-    "feedId": "feed_e5f69fa3",
-    "feedName": "Open AI blog",
-    "source": "Open AI blog",
-    "title": "Investing in San Francisco",
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "pubDate": "2026-12-10T15:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.040Z"
-  },
-  {
-    "id": "3abeeafc",
-    "feedId": "feed_d72ae229",
-    "feedName": "The Verge - AI",
-    "source": "The Verge - AI",
-    "title": "Meet the man who designed Anthropic’s wild corporate structure",
-    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-    "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of…",
-    "pubDate": "2026-12-10T15:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T21:09:34.846Z"
-  },
-  {
-    "id": "473d35a3",
-    "feedId": "feed_7f6b34f5",
-    "feedName": "ActuIA",
-    "source": "ActuIA",
-    "title": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
-    "link": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
-    "description": "Brain Perception Decoder, publié le 10 décembre par Meta FAIR avec l'ENS, l'Inserm, Inria et le CEA, s'appuie sur une version IRM d'Universal Brain Model, présenté la veille. Le modèle prédit, à partir de 30 secondes d'IRM fonctionnelle, des représe…",
-    "pubDate": "2026-12-10T14:15:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
-  },
-  {
-    "id": "7a8be642",
-    "feedId": "feed_e5f69fa3",
-    "feedName": "Open AI blog",
-    "source": "Open AI blog",
-    "title": "Honoring human rights defenders",
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "pubDate": "2026-12-10T14:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.040Z"
-  },
-  {
-    "id": "dce7578e",
-    "feedId": "feed_d72ae229",
-    "feedName": "The Verge - AI",
-    "source": "The Verge - AI",
-    "title": "I wore Google’s trendy new AI glasses for a week",
-    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "description": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served…",
-    "pubDate": "2026-12-10T14:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:11.982Z"
-  },
-  {
-    "id": "f61fea06",
-    "feedId": "feed_3802eede",
-    "feedName": "DeepMind Google",
-    "source": "DeepMind Google",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "pubDate": "2026-12-10T13:59:25.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.130Z"
-  },
-  {
-    "id": "34dbf68c",
-    "feedId": "feed_7f6b34f5",
-    "feedName": "ActuIA",
-    "source": "ActuIA",
-    "title": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
-    "link": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
-    "description": "Le 8 décembre, Brad Smith, président de Microsoft, a écrit que des agents d'IA communiquent en « neuralese », sans exemple ni modèle nommé, dans un texte qui réclame une loi fédérale sur la sécurité de l'IA au premier semestre 2027. Le terme, apparu…",
-    "pubDate": "2026-12-10T12:08:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
-  },
-  {
-    "id": "de9eb563",
-    "feedId": "feed_e5f69fa3",
-    "feedName": "Open AI blog",
-    "source": "Open AI blog",
-    "title": "Additional privacy information for Australian users",
-    "link": "https://openai.com/policies/au-privacy-information",
-    "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "pubDate": "2026-12-10T12:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.040Z"
-  },
-  {
-    "id": "15eb10fc",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Test Garmin Edge Explore 3 Plus : le compteur de vélo à commandes vocales dédié aux cyclistes amateurs",
-    "link": "https://www.zdnet.fr/guide-achat/test-garmin-edge-explore-3-plus-le-compteur-de-velo-a-commandes-vocales-dedie-aux-cyclistes-amateurs-509801.htm",
-    "description": "Ce GPS dispose d'un grand écran, d'une prise en charge étendue des cartes et d'une interface utilisateur simple.",
-    "pubDate": "2026-12-10T11:12:59.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "b78a9660",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
-    "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm",
-    "description": "Face aux dérives des agents autonomes en 2026, Microsoft juge l’autorégulation caduque. L’éditeur appelle a un cadre légal, s’inspirant de l’aviation civile, du secteur nucléaire et des contrôles bancaires anti-blanchiment pour encadrer les modèles…",
-    "pubDate": "2026-12-10T11:12:13.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "d977d11e",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Empreinte énergétique de l'IA : une étude d'OpenAI révèle le poids des requêtes complexes sur l'inférence",
-    "link": "https://www.zdnet.fr/actualites/empreinte-energetique-de-lia-une-etude-dopenai-revele-le-poids-des-requetes-complexes-sur-linference-509800.htm",
-    "description": "OpenAI chiffre pour la première fois la consommation de ChatGPT et Codex : 2,9 wattheures d'électricité et jusqu'à 12 millilitres d'eau par requête aux États-Unis. Si l'éditeur met en avant ses gains d'efficacité, l'exclusion des usages entreprises…",
-    "pubDate": "2026-12-10T10:12:40.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "889ec829",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Australie : TikTok et Instagram progressent chez les moins de 16 ans malgré l'interdiction",
-    "link": "https://www.zdnet.fr/actualites/australie-tiktok-et-instagram-progressent-chez-les-moins-de-16-ans-malgre-linterdiction-509782.htm",
-    "description": "Un an après l’entrée en vigueur des restrictions sur les réseaux sociaux en Australie, 81 % des jeunes de 10 à 15 ans continuent de fréquenter les plateformes concernées. Les autorités dénoncent le manque d’efficacité des mesures prises par les géan…",
-    "pubDate": "2026-12-10T10:12:21.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "eda447df",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "ZDNET Morning 10/12/2026 : Secteur public : 10 % des dépenses IT dans la cyber ? Jensen Huang payé 1$, Les jeunes se tournent vers l'IA pour investir,...",
-    "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm",
-    "description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-    "pubDate": "2026-12-10T10:12:19.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "f8568192",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Pour Emmanuel Macron, \"l' intelligence artificielle et la robotisation\" représentent \"rupture ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/politique/video-pour-emmanuel-macron-l-intelligence-artificielle-et-la-robotisation-representent-rupture-anthropologique_VN-202612100382.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3caQpgkPhCBmq53tBHCrTi",
-    "description": "Pour Emmanuel Macron, \"l' intelligence artificielle et la robotisation\" représentent \"rupture anthropologique\". Emmanuel Macron s'exprime depuis l ...",
-    "pubDate": "2026-12-10T09:53:56.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "ade544d2",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "L'IA, cette petite revanche des seniors et des manuels - Les Echos",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lesechos.fr/idees-debats/editos-analyses/lia-cette-petite-revanche-des-seniors-et-des-manuels-2267168&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3qI-PCpAU7LXY0tl3RG8pU",
-    "description": "Alors que l' intelligence artificielle menace les emplois des plus jeunes dans certains métiers, l'expertise des seniors est revalorisée.",
-    "pubDate": "2026-12-10T09:46:04.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "ced71c42",
-    "feedId": "feed_7f6b34f5",
-    "feedName": "ActuIA",
-    "source": "ActuIA",
-    "title": "Le transformer antifraude de Mollie bat un LightGBM qui voyait les mêmes paiements",
-    "link": "https://www.actuia.com/actualite/le-transformer-antifraude-de-mollie-bat-un-lightgbm-qui-voyait-les-memes-paiements/",
-    "description": "Le 3 décembre, Mollie a décrit sur arXiv Chopper, un transformer antifraude de 6,2 millions de paramètres qui lit jusqu'à 512 paiements reçus par un marchand ; un responsable de NVIDIA cosigne l'article. Sur un mois de test d'environ 5 millions de p…",
-    "pubDate": "2026-12-10T09:35:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.698Z"
-  },
-  {
-    "id": "2371dc05",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Intelligence artificielle : Infogene annonce l'acquisition d'Adservio - Mesinfos.fr",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://mesinfos.fr/75000-paris/intelligence-artificielle-infogene-annonce-l-acquisition-d-adservio-344904.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw1O7Odx7nlFzJKstTIcYYQ2",
-    "description": "Intelligence artificielle : Infogene annonce l'acquisition d'Adservio. La filiale digitale du Groupe Vulcain est conseillée par le cabinet Lawderis ...",
-    "pubDate": "2026-12-10T09:27:40.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "e5e61b8b",
-    "feedId": "feed_73d2bb9d",
-    "feedName": "Hugging Face Blog",
-    "source": "Hugging Face Blog",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "description": "",
-    "pubDate": "2026-12-10T09:18:08.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
-  },
-  {
-    "id": "21a414ac",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Sécurité d'internet et chiffrement: les géants de l' intelligence artificielle accusés d'un jeu dangereux",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.letemps.ch/cyber/intelligence-artificielle/securite-d-internet-et-chiffrement-les-geants-de-l-intelligence-artificielle-accuses-d-un-jeu-dangereux&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw14HMJKnV13FH2DAwrYnCwj",
-    "description": "En apparence, les géants de l' intelligence artificielle (IA) font tout juste concernant la sécurité d'internet. Ces derniers jours, OpenAI, Anthropic ...",
-    "pubDate": "2026-12-10T09:15:09.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "8cac8491",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar alors que les enquêtes s'étendent",
-    "link": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm",
-    "description": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes visant son patron et ses clients, et reconnaît des failles dans ses contrôles internes. Jensen Huang, revenu à la tête du groupe, n'y est plus payé qu'un dollar par an et a abandonné…",
-    "pubDate": "2026-12-10T09:12:50.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "a711a842",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Le nombre d'appels au Samu explose ! L' intelligence artificielle de Google mise en cause",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://actu.orange.fr/france/le-nombre-d-appels-au-samu-explose-l-intelligence-artificielle-de-google-mise-en-cause-l-express-via-6medias-CNT000002ufNnx.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw1lIhu010_ZbBq28a2JzY0q",
-    "description": "... intelligence artificielle . Sur les sujets de santé, l'outil se limite à des repères de base et redirige quasi systématiquement les utilisateurs ...",
-    "pubDate": "2026-12-10T09:08:49.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "cce2b58d",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "IA au travail : la BCE souligne les limites des gains de productivité - Le Monde Informatique",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2-E2AVBBow5h3WU_1Jj5P1",
-    "description": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs utilisant l' intelligence artificielle au travail ...",
-    "pubDate": "2026-12-10T08:46:59.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "db7ace68",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Intelligence artificielle : combien d'électricité et d'eau consomme ChatGPT pour une requête ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/intelligence-artificielle-combien-d-electricite-et-d-eau-consomme-chatgpt-pour-une-requete-openai-leve-un-coin-du-voile-31859966.php&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0WVR8lqdsnxtZcCJS3T8rM",
-    "description": "OpenAI, le créateur de ChatGPT, a levé mercredi un coin du voile sur l'empreinte environnementale de l' intelligence artificielle (IA), avec une étude ...",
-    "pubDate": "2026-12-10T08:40:16.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "6a514e04",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "\"Un outil d'aide à la décision\": 42% des Français envisagent d'utiliser l'IA pour choisir leur ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bfmtv.com/tech/intelligence-artificielle/un-outil-d-aide-a-la-decision-42-des-francais-envisagent-d-utiliser-l-ia-pour-choisir-leur-president-selon-une-etude_AN-202612100046.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2eRv0SnEJch0_seHF3Scsz",
-    "description": "Le think tank précise que ces personnes sont pour l'essentiel des utilisateurs déjà installés de l' intelligence artificielle , 74% y ayant recours ...",
-    "pubDate": "2026-12-10T08:30:35.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "941ddd87",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Comment les professionnels du logement social intègrent l' intelligence artificielle",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lemoniteur.fr/immobilier/logement-social/hlm/comment-les-professionnels-du-logement-social-integrent-lintelligence-artificielle.NF5Q277LOFHC3FM4LGF765WOTU.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2fFd_uixpljGpkz7zktwen",
-    "description": "Des logements sociaux en Vendée. Construction, rénovation, exploitation, gestion locative… L' intelligence artificielle s'impose dans le secteur HLM ...",
-    "pubDate": "2026-12-10T08:13:18.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "6e710ef7",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Reddit m'a pris pour un ado et a restreint l'accès à mon compte, mais j'ai réglé le problème en quelques secondes",
-    "link": "https://www.zdnet.fr/actualites/reddit-ma-pris-pour-un-ado-et-a-restreint-lacces-a-mon-compte-mais-jai-regle-le-probleme-en-quelques-secondes-509944.htm",
-    "description": "Les nouveaux contrôles d'âge de Reddit, basés sur l'IA, peuvent parfois signaler à tort des adultes comme étant des mineurs. Voici comment vérifier votre âge et retrouver dès aujourd'hui un accès complet.",
-    "pubDate": "2026-12-10T08:12:53.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "87678f94",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "ZD Tech : Gestion de patrimoine, près de 20 % des moins de 35 ans suivent déjà une IA",
-    "link": "https://www.zdnet.fr/actualites/zd-tech-gestion-de-patrimoine-pres-de-20-des-moins-de-35-ans-suivent-deja-une-ia-509263.htm",
-    "description": "D'après le baromètre de l'AMF, 11 % des Français et près de 20 % des moins de 35 ans interrogent une IA avant d'investir. Face aux erreurs fiscales des chatbots, des cabinets comme DeCarion et Justae réinventent le conseil patrimonial.",
-    "pubDate": "2026-12-10T08:12:40.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "da611bf9",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Google Cloud ouvre son agent Gemini aux modèles d'Anthropic et d'OpenAI",
-    "link": "https://www.zdnet.fr/actualites/google-cloud-ouvre-son-agent-gemini-aux-modeles-danthropic-et-dopenai-509780.htm",
-    "description": "Les entreprises pourront choisir entre plusieurs modèles pour faire travailler l'agent IA de Google, dont ceux d'Anthropic et d'OpenAI. Déployé dans le monde entier, sur le web et le mobile, il se connecte aux logiciels métier courants et s'accompag…",
-    "pubDate": "2026-12-10T08:12:26.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:12.419Z"
-  },
-  {
-    "id": "293deebf",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Cloudflare coupe son DNS 1.1.1.1 en Belgique, après le retrait de Quad9 en France",
-    "link": "https://www.zdnet.fr/actualites/cloudflare-coupe-son-dns-1-1-1-1-en-belgique-apres-le-retrait-de-quad9-en-france-509957.htm",
-    "description": "Contraint par la justice belge de filtrer des sites de streaming sportif sous peine de 100 000 € d'astreinte par jour, Cloudflare suspendra son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier prochain. Une décision qui fait écho au retrait de…",
-    "pubDate": "2026-12-10T08:12:11.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "90ffcec3",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Smartphone pratique : le partage de fichiers entre Android et iOS est désormais plus simple !",
-    "link": "https://www.zdnet.fr/pratique/smartphone-pratique-le-partage-de-fichiers-entre-android-et-ios-est-desormais-plus-simple-509839.htm",
-    "description": "La fonctionnalité Quick Share vers AirDrop (ou en sens inverse) est maintenant prise en charge par plus de 70 appareils Android. Voici comment l'utiliser. Et vérifiez si votre mobile est compatible.",
-    "pubDate": "2026-12-10T08:12:05.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "f4f7731b",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Idées | Avec l'IA, on fait face à la convergence des périls - Le Devoir",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ledevoir.com/opinion/idees/1031507/ia-on-fait-face-convergence-perils&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0IfKhpl7BhNtj7M4fc55aY",
-    "description": "Cette dépendance économique n'est pas sans conséquences politiques. Paradoxalement, la puissance politique des géants de l' intelligence artificielle ...",
-    "pubDate": "2026-12-10T08:02:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "c4fe19ed",
-    "feedId": "feed_e5f69fa3",
-    "feedName": "Open AI blog",
-    "source": "Open AI blog",
-    "title": "Reconstructing molecular structures with AI",
-    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "pubDate": "2026-12-10T08:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:45.040Z"
-  },
-  {
-    "id": "5ccaa163",
-    "feedId": "feed_592e3479",
-    "feedName": "Simon Willison Weblog",
-    "source": "Simon Willison Weblog",
-    "title": "Quoting Claude Model 4",
-    "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-    "description": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a lan…",
-    "pubDate": "2026-12-10T07:35:15.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
-  },
-  {
-    "id": "a57673d0",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "ENTRETIEN. « La colère mondiale contre les data centers est justifiée - Ouest-France",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ouest-france.fr/high-tech/intelligence-artificielle/entretien-la-colere-mondiale-contre-les-data-centers-est-justifiee-lingenieur-philippe-bihouix-explique-pourquoi-d4a3080e-ee7b-11f1-a017-cdc15e202018&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2KC5IK7ylwIIz6Xn5T43xE",
-    "description": "Les centres de données, de plus en plus gigantesques pour répondre à la demande de l' intelligence artificielle , suscitent une opposition ...",
-    "pubDate": "2026-12-10T07:31:44.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "258cb621",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "La musculation occupe désormais la troisième place parmi les sports les plus pratiqués sur Strava, comment Apple, Google et Garmin s'adaptent",
-    "link": "https://www.zdnet.fr/actualites/la-musculation-occupe-desormais-la-troisieme-place-parmi-les-sports-les-plus-pratiques-sur-strava-comment-apple-google-et-garmin-sadaptent-509941.htm",
-    "description": "De nouveaux publics, comme les femmes et la génération Z, ont fait leur apparition dans les salles de musculation cette année. Et les fabricants de montres connectées y prêtent attention.",
-    "pubDate": "2026-12-10T07:12:45.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "0e1d3207",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "YouTube arrive enfin sur Android Auto, mais il y a un hic",
-    "link": "https://www.zdnet.fr/actualites/youtube-arrive-enfin-sur-android-auto-mais-il-y-a-un-hic-509935.htm",
-    "description": "Les utilisateurs d'Android Auto peuvent enfin se passer des solutions de contournement fastidieuses pour bénéficier de la prise en charge native de YouTube. Mais cela ne concerne pas toutes les marques et tous les modèles.",
-    "pubDate": "2026-12-10T07:12:45.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "a8295d0f",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Zorin OS 18.2 est peut-être le meilleur moyen de se passer de Windows, voici pourquoi",
-    "link": "https://www.zdnet.fr/actualites/zorin-os-18-2-est-peut-etre-le-meilleur-moyen-de-se-passer-de-windows-voici-pourquoi-509938.htm",
-    "description": "J'ai testé une version préliminaire, et cette distribution Linux quasi parfaite est bel et bien à la hauteur de sa réputation. Voici toutes les nouveautés et améliorations.",
-    "pubDate": "2026-12-10T07:12:34.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "2832fa49",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Comment utiliser le nouveau VPN gratuit de Firefox sur votre iPhone, et quand passer à la version supérieure",
-    "link": "https://www.zdnet.fr/actualites/comment-utiliser-le-nouveau-vpn-gratuit-de-firefox-sur-votre-iphone-et-quand-passer-a-la-version-superieure-509931.htm",
-    "description": "Le VPN intégré à Firefox pour iOS devrait fonctionner correctement pour la navigation sur le Web et la messagerie électronique, même s'il peut bloquer certaines fonctionnalités d'iOS.",
-    "pubDate": "2026-12-10T07:12:06.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "1f443a2c",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Cuivre et intelligence artificielle : une corrélation exagérée en 2026 | Allnews",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://allnews.ch/content/points-de-vue/cuivre-et-intelligence-artificielle-une-correlation-exageree-en-2026&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2j9c4DdjxWERoYrpeTeNAu",
-    "description": "Cuivre et intelligence artificielle : une corrélation exagérée en 2026. 10 Dec 2026 - 07:00. Asad Farid, J. Safra Sarasin. 2 minutes de lecture. En ...",
-    "pubDate": "2026-12-10T06:22:58.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "698161af",
-    "feedId": "feed_d47aff04",
-    "feedName": "Zapier Blog",
-    "source": "Zapier Blog",
-    "title": "The 16 best AI video generators in 2026",
-    "link": "https://zapier.com/blog/best-ai-video-generator",
-    "description": "Consuming video is easy. Producing good video is not. Putting together a script, getting all the footage, and editing everything to perfection—or as close as possible—can eat up enormous chunks of your time. As it does for everything right now, AI h…",
-    "pubDate": "2026-12-10T06:00:00.000Z",
-    "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.866Z"
-  },
-  {
-    "id": "8155d747",
-    "feedId": "feed_d47aff04",
-    "feedName": "Zapier Blog",
-    "source": "Zapier Blog",
-    "title": "The 3 best AI website builders in 2026",
-    "link": "https://zapier.com/blog/best-ai-website-builder",
-    "description": "Vibe coding tools like Lovable and AI coding agents like Codex and Claude Code have totally changed the concept of building. You can now create a web app from a couple of text prompts, so can you do the same with a website? In short, yes. Though it'…",
-    "pubDate": "2026-12-10T06:00:00.000Z",
-    "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.866Z"
-  },
-  {
-    "id": "66755e86",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Alexis Falcin, l'Oiseau Rare : IA générative et bien-être des salariés : entre soulagement et nouvelles tensions",
-    "link": "https://www.zdnet.fr/tribune/alexis-falcin-loiseau-rare-ia-generative-et-bien-etre-des-salaries-entre-soulagement-et-nouvelles-tensions-509427.htm",
-    "description": "Soulagement de la charge de travail d'un côté, technostress et isolement de l'autre : les études sur l'IA générative en entreprise dressent un bilan contrasté. Alexis Falcin, consultant en intelligence artificielle chez l'Oiseau Rare, détaille les l…",
-    "pubDate": "2026-12-10T05:12:51.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "361f7004",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Olivier Goy a été diagnostiqué de la maladie de Charcot en 2020. - Brut",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.brut.media/fr/videos/sciences-technologies/ia/olivier-goy-a-ete-diagnostique-de-la-maladie-de-charcot-en-2020&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw3wbHUDR8iSjudGGoqXDTe2",
-    "description": "Aujourd'hui, il communique grâce à une intelligence artificielle qu'il a contribué à coder, qui prononce les mots avec sa propre voix reconstituée.",
-    "pubDate": "2026-12-10T05:04:42.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "3d4efce4",
-    "feedId": "feed_d47aff04",
-    "feedName": "Zapier Blog",
-    "source": "Zapier Blog",
-    "title": "The best AI writing generators in 2027",
-    "link": "https://zapier.com/blog/best-ai-writing-generator",
-    "description": "Almost any modern AI tool can generate writing: it's how we communicate with them. But if you've landed on this article, you presumably want more of an answer than that. So, I'm going to look at the best AI writing generators that make the whole pro…",
-    "pubDate": "2026-12-10T05:00:00.000Z",
-    "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.866Z"
-  },
-  {
-    "id": "9a63d7fc",
-    "feedId": "feed_d47aff04",
-    "feedName": "Zapier Blog",
-    "source": "Zapier Blog",
-    "title": "What is Nano Banana? Google's image generation and editing model",
-    "link": "https://zapier.com/blog/gemini-nano-banana",
-    "description": "Generative AI has come a long way from the early days of nightmarish images and alien-ish misspellings. I have to drop my favorite examples from one of the early-days ChatGPT Facebook groups I joined. (Sorry.) Plenty of AI image models have made thi…",
-    "pubDate": "2026-12-10T05:00:00.000Z",
-    "category": "NoCode",
-    "fetchedAt": "2026-12-14T08:04:44.866Z"
-  },
-  {
-    "id": "ba80b7f3",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Intelligence artificielle dans le sport local : un guide Espagnol pour accompagner les ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://patrickbayeux.com/actualites/intelligence-artificielle-sport-local-guide-accompagner-les-collectivites/&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw2K07kCuquxnDUgFlY8gPVZ",
-    "description": "L' intelligence artificielle est déjà entrée dans le quotidien du sport local, souvent sans décision préalable des organisations. Dans un guide de ...",
-    "pubDate": "2026-12-10T04:41:53.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "b23faae1",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "L'assistant IA de Sonos ne remplacera pas Alexa, mais c'est un excellent DJ personnel",
-    "link": "https://www.zdnet.fr/actualites/lassistant-ia-de-sonos-ne-remplacera-pas-alexa-mais-cest-un-excellent-dj-personnel-509909.htm",
-    "description": "Sonos 27voice constitue une amélioration par rapport à Sonos Voice Control, mais il ne faut pas trop en attendre.",
-    "pubDate": "2026-12-10T04:12:57.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "4c4f57fe",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "En 2026, les agents ont utilisé 24 fois plus de jetons que nous – et 9 autres conclusions tirées du rapport « State of AI »",
-    "link": "https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm",
-    "description": "Le dernier rapport « State of AI » d'OpenRouter a bouleversé ma façon d'envisager le déploiement d'agents, la gestion budgétaire des jetons et le choix des modèles. Voici pourquoi.",
-    "pubDate": "2026-12-10T04:12:55.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.427Z"
-  },
-  {
-    "id": "63dee67d",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Arnaques, virus, faux sites : Avast Premium Security profite de 60 % de remise",
-    "link": "https://www.zdnet.fr/publicite/arnaques-virus-faux-sites-avast-premium-security-profite-de-60-de-remise-509406.htm",
-    "description": "Avec jusqu’à 60 % de réduction la première année, Avast Premium Security renforce la protection des ordinateurs et des mobiles contre les virus, les sites frauduleux et les arnaques en ligne.",
-    "pubDate": "2026-12-10T04:12:41.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-13T18:07:16.581Z"
-  },
-  {
-    "id": "3a780ee4",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Avec HypAIRion, l’armée expérimente un premier vol d’IA embarquée sur un Mirage",
-    "link": "https://www.zdnet.fr/actualites/avec-hypairion-larmee-experimente-un-premier-vol-dia-embarquee-sur-un-mirage-509865.htm",
-    "description": "Le projet HypAIRion de l’armée de l’Air et de l’Espace a été l’occasion d’une première expérimentation associant IA embarquée et chasseur Mirage 2000D. Qualifié de “réussite”, ce vol est une étape de la modernisation de l’aviation de combat français…",
-    "pubDate": "2026-12-10T03:12:38.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-12T11:17:17.325Z"
-  },
-  {
-    "id": "d41f1208",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Résilier son VPN : les étapes à suivre avant le prochain prélèvement",
-    "link": "https://www.zdnet.fr/guide-achat/resilier-son-vpn-les-etapes-a-suivre-avant-le-prochain-prelevement-509138.htm",
-    "description": "Résilier son VPN sans mauvaise surprise : désactivez le renouvellement, choisissez le bon canal et obtenez un remboursement si le prélèvement est passé.",
-    "pubDate": "2026-12-10T03:12:24.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-13T18:07:16.581Z"
-  },
-  {
-    "id": "445bd133",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "6G, IA, modernisation des réseaux… Les opérateurs à nouveau face au mur de l'investissement",
-    "link": "https://www.zdnet.fr/actualites/6g-ia-modernisation-des-reseaux-les-operateurs-a-nouveau-face-au-mur-de-linvestissement-509846.htm",
-    "description": "Après avoir déployé la fibre et la 5G, les opérateurs télécoms devront financer l’arrivée de nouvelles technologies tout en renforçant la résilience de leurs réseaux. Soit de 10 à 13 milliards d’euros par an d’investissements à moyen terme.",
-    "pubDate": "2026-12-10T02:12:57.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T21:09:35.496Z"
-  },
-  {
-    "id": "b8d8c2d5",
-    "feedId": "feed_3ad51128",
-    "feedName": "ZDNet France - IA",
-    "source": "ZDNet France - IA",
-    "title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
-    "link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm",
-    "description": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
-    "pubDate": "2026-12-10T02:12:16.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T21:09:35.496Z"
-  },
-  {
-    "id": "bd1ee9d3",
-    "feedId": "feed_592e3479",
-    "feedName": "Simon Willison Weblog",
-    "source": "Simon Willison Weblog",
-    "title": "PSF Fundraiser campaign for 2026",
-    "link": "https://simonwillison.net/2026/Dec/10/donate/",
-    "description": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and M…",
-    "pubDate": "2026-12-10T01:39:20.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
-  },
-  {
-    "id": "4e5535c5",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Des développeurs cachent un message dans le nouveau Rayman pour dénoncer le recours ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lesnumeriques.com/intelligence-artificielle/des-developpeurs-cachent-un-message-dans-le-nouveau-rayman-pour-denoncer-le-recours-a-l-intelligence-artificielle-chez-ubisoft-n269424.html&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0P8YQezwapzqrBuMfC5JaB",
-    "description": "... intelligence artificielle chez Ubisoft. Il est notamment question du traitement des développeurs par l'entreprise française mais aussi de la ...",
-    "pubDate": "2026-12-10T00:37:34.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "64625b8d",
-    "feedId": "feed_73d2bb9d",
-    "feedName": "Hugging Face Blog",
-    "source": "Hugging Face Blog",
-    "title": "Phonon TTS now speaks 15 languages",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "description": "",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
-  },
-  {
-    "id": "6e3ddcfe",
-    "feedId": "feed_73d2bb9d",
-    "feedName": "Hugging Face Blog",
-    "source": "Hugging Face Blog",
-    "title": "Accelerating Color’s beta development with open models",
-    "link": "https://huggingface.co/blog/color-speech",
-    "description": "",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
-  },
-  {
-    "id": "68f39acf",
-    "feedId": "feed_73d2bb9d",
-    "feedName": "Hugging Face Blog",
-    "source": "Hugging Face Blog",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "description": "",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.961Z"
-  },
-  {
-    "id": "5b2fd986",
-    "feedId": "feed_592e3479",
-    "feedName": "Simon Willison Weblog",
-    "source": "Simon Willison Weblog",
-    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-    "description": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then b…",
-    "pubDate": "2026-12-09T23:56:27.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
-  },
-  {
-    "id": "e8e3cde1",
-    "feedId": "feed_d72ae229",
-    "feedName": "The Verge - AI",
-    "source": "The Verge - AI",
-    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in test…",
-    "pubDate": "2026-12-09T23:19:04.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-11T04:02:11.982Z"
-  },
-  {
-    "id": "18aa13b3",
-    "feedId": "feed_592e3479",
-    "feedName": "Simon Willison Weblog",
-    "source": "Simon Willison Weblog",
-    "title": "datasette-llama-server-mac 1.1.1a0",
-    "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-    "description": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Dataset…",
-    "pubDate": "2026-12-09T22:58:54.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
-  },
-  {
-    "id": "ad4dd701",
-    "feedId": "feed_592e3479",
-    "feedName": "Simon Willison Weblog",
-    "source": "Simon Willison Weblog",
-    "title": "datasette-llama-server 0.1a0",
-    "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-    "description": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI…",
-    "pubDate": "2026-12-09T22:49:53.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:43.921Z"
-  },
-  {
-    "id": "f24efe2a",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "INTELLIGENCE ARTIFICIELLE -Qui peut mener des recherches en mathématiques et en ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.boursorama.com/bourse/actualites/intelligence-artificielle-qui-peut-mener-des-recherches-en-mathematiques-et-en-cryptographie-94cabf8c135b1063bf2b18c0ecb5364a&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0ofoXDP8ZO69RR46rlHXnN",
-    "description": "09/12/2026 à 23:00. Écouter cet article. INTELLIGENCE ARTIFICIELLE -Qui peut mener des recherches en ...",
-    "pubDate": "2026-12-09T22:42:38.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "656be74c",
-    "feedId": "feed_9bbd3683",
-    "feedName": "Google AI Blog",
-    "source": "Google AI Blog",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-    "pubDate": "2026-12-09T22:30:00.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-14T08:04:44.088Z"
-  },
-  {
-    "id": "ee254e0e",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Obama raconte comment Elon Musk l'avait alerté dès 2015 des dangers de l'IA - Le Figaro",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lefigaro.fr/secteur/high-tech/si-nous-ne-faisons-rien-des-maintenant-elle-va-detruire-l-humanite-obama-raconte-comment-elon-musk-l-avait-alerte-des-2015-des-dangers-de-l-ia-20261209&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw38mP___FvLpcgxKjOTtZGk",
-    "description": "Pour l'ancien président américain, les grands noms de l' intelligence artificielle «ne jouent pas la comédie» lorsqu'ils alertent sur les dangers ...",
-    "pubDate": "2026-12-09T21:53:14.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
-  },
-  {
-    "id": "444c3a9d",
-    "feedId": "feed_d5c7b40e",
-    "feedName": "Alertes Google IA",
-    "source": "Alertes Google IA",
-    "title": "Pourquoi se former à un métier que l'IA fera demain ? « Les études devront davantage ...",
-    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lesechos.fr/idees-debats/cercle/pourquoi-se-former-a-un-metier-que-lia-fera-demain-les-etudes-devront-davantage-favoriser-les-activites-creatives-lart-de-la-parole-2267041&ct=ga&cd=CAIyGWIyODljMWZjNWUwNzcyYzY6ZnI6ZnI6RlI&usg=AOvVaw0-Ncy_54u7Pu6gdn_l8XNr",
-    "description": "Quelle est la réalité d'un retour en grâce possible des métiers manuels si l' intelligence artificielle appliquée à la robotique remplace bientôt la ...",
-    "pubDate": "2026-12-09T21:22:15.000Z",
-    "category": "IA",
-    "fetchedAt": "2026-12-10T10:56:32.197Z"
   }
 ]
