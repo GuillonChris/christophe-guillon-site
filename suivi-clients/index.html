@@ -6,9 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Espace Client - Christophe Guillon Conseils</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
@@ -56,15 +54,8 @@
       object-fit: contain;
       margin-bottom: 12px;
     }
-    .card h1 {
-      font-size: 18px;
-      margin: 0 0 6px;
-    }
-    .card p {
-      font-size: 13px;
-      color: #64748b;
-      margin: 0 0 20px;
-    }
+    .card h1 { font-size: 18px; margin: 0 0 6px; }
+    .card p { font-size: 13px; color: #64748b; margin: 0 0 20px; }
     .card input {
       width: 100%;
       padding: 11px 14px;
@@ -84,16 +75,15 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .card button:hover {
-      background: #0369a1;
-    }
+    .card button:hover { background: #0369a1; }
   </style>
 </head>
 <body>
   <div id="app"></div>
 
   <script>
-    const GAS_WEBAPP_URL = "https://script.google.com/a/macros/christophe-guillon.com/s/AKfycbx-j_OIEiqkp6T9BKmrdVewpIfGX_O-u4zDuj2__UFmq3L25g-vJetVEb9dCPjrtBcV/exec";
+    // URL publique universelle (sans /a/macros/christophe-guillon.com/)
+    const GAS_WEBAPP_URL = "COLLE_TON_URL_EXEC_SANS_DOMAINE_ICI";
     const app = document.getElementById("app");
     const params = new URLSearchParams(window.location.search);
 
