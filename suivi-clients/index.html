@@ -4,55 +4,143 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Administration Suivi Clients - Christophe Guillon Conseils</title>
+  <title>Espace Client - Christophe Guillon Conseils</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
     html, body {
       margin: 0;
       padding: 0;
       width: 100%;
       height: 100%;
-      overflow: hidden;
       background-color: #f8fafc;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #0f172a;
     }
-    iframe {
-      width: 100%;
-      height: 100%;
+    iframe.portal-frame {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
       border: 0;
       display: block;
+      z-index: 10;
     }
-    .fallback-bar {
-      position: fixed;
-      bottom: 12px;
-      right: 12px;
-      z-index: 50;
+    .spectrum {
+      height: 4px;
+      background: linear-gradient(90deg, #0284c7 0%, #65a30d 28%, #eab308 52%, #dc2626 76%, #a21caf 100%);
+    }
+    .login-wrap {
+      min-height: calc(100vh - 4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
       background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .card img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      margin-bottom: 12px;
+    }
+    .card h1 {
+      font-size: 18px;
+      margin: 0 0 6px;
+    }
+    .card p {
+      font-size: 13px;
+      color: #64748b;
+      margin: 0 0 20px;
+    }
+    .card input {
+      width: 100%;
+      padding: 11px 14px;
       border: 1px solid #cbd5e1;
       border-radius: 10px;
-      padding: 6px 12px;
-      font-size: 12px;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+      font-size: 14px;
+      margin-bottom: 12px;
     }
-    .fallback-bar a {
-      color: #0284c7;
-      text-decoration: none;
+    .card button {
+      width: 100%;
+      padding: 11px 16px;
+      background: #0284c7;
+      color: #ffffff;
+      border: 0;
+      border-radius: 10px;
+      font-size: 14px;
       font-weight: 600;
+      cursor: pointer;
     }
-    .fallback-bar a:hover {
-      text-decoration: underline;
+    .card button:hover {
+      background: #0369a1;
     }
   </style>
 </head>
 <body>
-  <iframe
-    src="https://script.google.com/a/macros/christophe-guillon.com/s/AKfycbx-j_OIEiqkp6T9BKmrdVewpIfGX_O-u4zDuj2__UFmq3L25g-vJetVEb9dCPjrtBcV/exec?mode=admin"
-    allowfullscreen>
-  </iframe>
+  <div id="app"></div>
 
-  <div class="fallback-bar">
-    <a href="https://script.google.com/a/macros/christophe-guillon.com/s/AKfycbx-j_OIEiqkp6T9BKmrdVewpIfGX_O-u4zDuj2__UFmq3L25g-vJetVEb9dCPjrtBcV/exec?mode=admin" target="_blank" rel="noopener noreferrer">
-      Ouvrir en plein écran ↗
-    </a>
-  </div>
+  <script>
+    const GAS_WEBAPP_URL = "https://script.google.com/a/macros/christophe-guillon.com/s/AKfycbx-j_OIEiqkp6T9BKmrdVewpIfGX_O-u4zDuj2__UFmq3L25g-vJetVEb9dCPjrtBcV/exec";
+    const app = document.getElementById("app");
+    const params = new URLSearchParams(window.location.search);
+
+    let token = params.get("token") || localStorage.getItem("cgc_client_token") || "";
+
+    if (token) {
+      localStorage.setItem("cgc_client_token", token.trim());
+      loadPortal(token.trim());
+    } else {
+      renderTokenPrompt();
+    }
+
+    function loadPortal(cleanToken) {
+      app.innerHTML = "";
+      const iframe = document.createElement("iframe");
+      iframe.className = "portal-frame";
+      iframe.src = GAS_WEBAPP_URL + "?token=" + encodeURIComponent(cleanToken);
+      iframe.setAttribute("scrolling", "yes");
+      iframe.allowFullscreen = true;
+      app.appendChild(iframe);
+    }
+
+    function renderTokenPrompt() {
+      app.innerHTML = `
+        <div class="spectrum"></div>
+        <div class="login-wrap">
+          <div class="card">
+            <img src="https://www.christophe-guillon.com/logo_CG2.png" alt="Christophe Guillon Conseils">
+            <h1>Espace Suivi Client</h1>
+            <p>Saisissez votre code d'accès personnel ou utilisez le lien complet reçu par email.</p>
+            <form onsubmit="submitManualToken(event)">
+              <input type="text" id="manual-token" required placeholder="Collez votre code d'accès ici...">
+              <button type="submit">Accéder à mon suivi</button>
+            </form>
+          </div>
+        </div>
+      `;
+    }
+
+    function submitManualToken(e) {
+      e.preventDefault();
+      const val = document.getElementById("manual-token").value.trim();
+      if (val) {
+        localStorage.setItem("cgc_client_token", val);
+        window.location.search = "?token=" + encodeURIComponent(val);
+      }
+    }
+  </script>
 </body>
 </html>
