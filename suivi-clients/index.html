@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Espace Client - Christophe Guillon Conseils</title>
+  <title>Administration Suivi Clients - Christophe Guillon Conseils</title>
   <style>
     * { box-sizing: border-box; }
     html, body {
@@ -44,27 +44,7 @@
       margin-bottom: 12px;
     }
     .card h1 { font-size: 18px; margin: 0 0 6px; }
-    .card p { font-size: 13px; color: #64748b; margin: 0 0 20px; }
-    .card input {
-      width: 100%;
-      padding: 11px 14px;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-    .card button {
-      width: 100%;
-      padding: 11px 16px;
-      background: #0284c7;
-      color: #ffffff;
-      border: 0;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .card button:hover { background: #0369a1; }
+    .card p { font-size: 13px; color: #64748b; margin: 0; }
     .spinner {
       width: 28px;
       height: 28px;
@@ -79,47 +59,19 @@
 </head>
 <body>
   <div class="spectrum"></div>
-  <div class="wrap" id="app"></div>
+  <div class="wrap">
+    <div class="card">
+      <img src="https://www.christophe-guillon.com/logo_CG2.png" alt="Christophe Guillon Conseils">
+      <div class="spinner"></div>
+      <h1>Accès Administration...</h1>
+      <p>Ouverture de votre console de gestion sécurisée.</p>
+    </div>
+  </div>
 
   <script>
-    // Remplace par l'URL complète de ton application Web Google Apps Script (/exec)
-    const GAS_WEBAPP_URL = "https://script.google.com/a/macros/christophe-guillon.com/s/AKfycbzezxUqlYKohP5HRG9dTR_-febxl20GIdfSUpqs877oUzVrWjPMbArXdn8W5eGPlH-b/exec";
-
-    const app = document.getElementById("app");
-    const params = new URLSearchParams(window.location.search);
-    const token = (params.get("token") || "").trim();
-
-    if (token) {
-      app.innerHTML = `
-        <div class="card">
-          <img src="https://www.christophe-guillon.com/logo_CG2.png" alt="Christophe Guillon Conseils">
-          <div class="spinner"></div>
-          <h1>Ouverture de votre espace client...</h1>
-          <p>Connexion sécurisée à votre suivi de prestation en cours.</p>
-        </div>
-      `;
-      window.location.replace(GAS_WEBAPP_URL + "?token=" + encodeURIComponent(token));
-    } else {
-      app.innerHTML = `
-        <div class="card">
-          <img src="https://www.christophe-guillon.com/logo_CG2.png" alt="Christophe Guillon Conseils">
-          <h1>Espace Suivi Client</h1>
-          <p>Saisissez votre code d'accès personnel ou utilisez le lien complet reçu par email.</p>
-          <form onsubmit="submitManualToken(event)">
-            <input type="text" id="manual-token" required placeholder="Collez votre code d'accès ici...">
-            <button type="submit">Accéder à mon suivi</button>
-          </form>
-        </div>
-      `;
-    }
-
-    function submitManualToken(e) {
-      e.preventDefault();
-      const val = document.getElementById("manual-token").value.trim();
-      if (val) {
-        window.location.href = GAS_WEBAPP_URL + "?token=" + encodeURIComponent(val);
-      }
-    }
+    // Colle exactement la même URL /exec que dans suivi/index.html
+    const GAS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzEKGVP8YNQbumfXO_ZPa43Cr4tAPX-nk_sI-sou5MGF50ATHOSTXX_A1IJZDpjfOic/exec";
+    window.location.replace(GAS_WEBAPP_URL + "?mode=admin");
   </script>
 </body>
 </html>
